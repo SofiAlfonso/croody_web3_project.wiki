@@ -2,7 +2,7 @@
 * [weekly 29/01/2026](weekly_29-01-2026)
 
 # Product Owner Meetings
-* [P0 Meeting 31/01/2026](#)
+* [PO Meeting 31/01/2026](#)
 
 # Retrospective
 * [Retro S0](#)
