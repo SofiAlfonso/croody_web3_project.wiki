@@ -1,4 +1,4 @@
-# Weekly
+# Weeklies
 * [weekly 29/01/2026](weekly_29-01-2026)
 
 # Product Owner Meetings
