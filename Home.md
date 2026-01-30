@@ -1,7 +1,5 @@
 # CROODY WEB 3 PLATFORM
 
-***
-
 ## Contexto
 
 mini-plataforma Web3 donde los usuarios tienen una billetera, un token propio, NFTs y un sistema de subastas, con mucha atención a la seguridad y funcionando sobre blockchain. La página puede: 
@@ -28,6 +26,7 @@ Dentro de esa misma billetera, el usuario debe poder:
 > - El NFT cambia automáticamente de dueño
 > - El dinero va al vendedor
 
+***
 
 ## [SPRINT 0](sprint_0)
 
