@@ -11,11 +11,11 @@
 
 ## Definición del Producto
 
-### [Generalidades del proyecto](#)
+### *  [Generalidades del proyecto](#)
 
-### [Determinación de necesidades](#)
+### * [Determinación de necesidades](#)
 
-### [User Story Mapping y Backlog del Producto](#)
+### * [User Story Mapping y Backlog del Producto](#)
 
 ## [Diseño de la Arquitectura](#)
 
