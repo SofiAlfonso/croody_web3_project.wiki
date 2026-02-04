@@ -11,7 +11,7 @@
 
 ## Definición del Producto
 
-> ### [Generalidades del proyecto](s0_generalidades)
+> ### [Generalidades del proyecto](S0_Generalidades)
 
 > ### [Determinación de necesidades](#)
 
