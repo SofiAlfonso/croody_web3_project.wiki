@@ -26,7 +26,7 @@ El objetivo es identificar similitudes, diferencias y oportunidades de mejora qu
 | Subastas / pujas | ✔️ | ✔️ | ✔️ (foco principal) | ✔️ |
 | Tiempo límite en subastas | ✔️ | ✔️ | ✔️ | ✔️ |
 | Transferencia automática al finalizar subasta | ✔️ | ✔️ | ✔️ | ✔️ |
-| Token propio de plataforma | ❌ | ✔️ (incentivos / rewards) | ❌ | ✔️ (ERC-20) |
+| Token propio de plataforma | ❌ | ✔️ (incentivos / rewards) | ❌ | ✔️ |
 | Regalías para creadores | ✔️ | ✔️ | ✔️ (protección fuerte) | ✔️ (opcional) |
 | Enfoque principal | Generalista | Gaming + comunidad | Arte digital | Wallet + token + NFTs |
 | Curaduría / verificación | ✔️ | ⚠️ Parcial | ✔️ | ❌ (no prioritaria) |
