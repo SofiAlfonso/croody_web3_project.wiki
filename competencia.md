@@ -16,14 +16,18 @@ El objetivo es identificar similitudes, diferencias y oportunidades de mejora qu
 
 ## 🧩 Cuadro Comparativo de Funcionalidades
 
-| Funcionalidad | OpenSea | Magic Eden | Exchange.art | Croody |
-|--------------|---------|------------|---------------|--------|
-| Marketplace de NFTs | ✔️ | ✔️ | ✔️ | ✔️ |
-| Blockchain soportada | Ethereum, Polygon, Solana | Solana, Ethereum, Ordinals | Solana | Ethereum (Testnet) |
-| Conexión con wallet Web3 | ✔️ MetaMask, WalletConnect | ✔️ Phantom y otras | ✔️ Phantom | ✔️ MetaMask / WalletConnect |
-| Minting de NFTs | ✔️ | ✔️ | ✔️ | ✔️ |
-| Compra a precio fijo | ✔️ | ✔️ | ✔️ | ✔️ |
-| Subastas / pujas | ✔️ | ✔️ | ✔️ (foco principal) | ✔️ |
+| Dimensión | OpenSea | Magic Eden | Exchange.art | Croody (Propuesta) |
+|----------|---------|------------|---------------|--------------------|
+| **Funcionalidad principal** | Marketplace NFT generalista que permite compra, venta y subastas de NFTs en múltiples categorías. | Marketplace NFT enfocado inicialmente en Solana, con expansión a otras redes y herramientas para creadores. | Marketplace especializado en arte digital, con fuerte énfasis en subastas y curaduría. | Ecosistema Web3 que integra wallet no custodial, token propio, NFTs y subastas automatizadas. |
+| **Gestión de NFTs** | Visualización, compra, venta, subastas y transferencias de NFTs. | Visualización, compra, venta, subastas y minting mediante launchpad. | Visualización, subastas y venta de NFTs enfocados en arte digital. | Visualización, envío y recepción de NFTs dentro de la wallet del ecosistema. |
+| **Subastas** | Soporta subastas con tiempo límite y transferencia automática del NFT al ganador. | Subastas temporizadas con pujas competitivas y cierre automático. | Subastas como mecanismo central de venta, con foco en arte y regalías. | Subastas con tiempo configurable, cancelación anticipada, precio objetivo y transferencia automática de activos. |
+| **Experiencia de Usuario (UX)** | Interfaz completa pero compleja debido a la gran cantidad de funcionalidades y usuarios. | Interfaz intuitiva y moderna, enfocada en rapidez y comunidad. | Interfaz limpia y orientada a artistas y coleccionistas de arte. | UX simplificada y directa, enfocada en minimizar fricción para usuarios nuevos en Web3. |
+| **Tecnologías principales** | Ethereum, Polygon, Solana; integración con múltiples wallets; arquitectura altamente escalable. | Solana y Ethereum; uso intensivo de herramientas Web3 modernas y launchpads. | Solana como red principal; contratos enfocados en NFTs de arte. | Ethereum Testnet; smart contracts ERC-20 y ERC-721; frontend web con conexión directa a wallet. |
+| **Modelo de negocio** | Cobro de comisiones por transacción y servicios premium para colecciones destacadas. | Comisiones por transacción, incentivos y recompensas mediante token del ecosistema. | Comisiones por subastas y servicios orientados a artistas y coleccionistas. | Proyecto académico sin fines comerciales, enfocado en validación técnica y conceptual del modelo Web3. |
+| **Token propio** | No posee token nativo de la plataforma. | Cuenta con token del ecosistema para incentivos y recompensas. | No utiliza token propio, opera directamente con NFTs y criptomoneda base. | Token nativo ERC-20 para transacciones internas y economía del ecosistema. |
+| **Seguridad** | Wallets no custodiales, firma de transacciones del lado del cliente, alto enfoque en protección de activos. | Wallets no custodiales, firma en cliente y estándares Web3 consolidados. | Wallets no custodiales y fuerte protección de regalías para creadores. | Wallet no custodial, firma de transacciones exclusivamente del lado del cliente y sin almacenamiento de llaves privadas. |
+| **Rendimiento y escalabilidad** | Alta escalabilidad, pero con costos elevados de gas en redes congestionadas. | Alto rendimiento en Solana, con bajas comisiones y tiempos rápidos. | Buen rendimiento en Solana, optimizado para subastas de arte. | Rendimiento suficiente para un MVP en testnet, priorizando claridad y seguridad sobre escalabilidad masiva. |
+| **Enfoque del producto** | Plataforma global y comercial con millones de usuarios. | Plataforma orientada a comunidad, gaming y creadores. | Plataforma de nicho enfocada en arte digital. | Plataforma educativa y experimental enfocada en demostrar principios Web3. | |
 | Tiempo límite en subastas | ✔️ | ✔️ | ✔️ | ✔️ |
 | Transferencia automática al finalizar subasta | ✔️ | ✔️ | ✔️ | ✔️ |
 | Token propio de plataforma | ❌ | ✔️ (incentivos / rewards) | ❌ | ✔️ |
