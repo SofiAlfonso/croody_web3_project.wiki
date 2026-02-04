@@ -28,14 +28,18 @@ Este enfoque genera múltiples inconvenientes:
 Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales.
 
 ##### Solución Propuesta
-Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre en un único ecosistema:
+Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre:
 
 - Wallet no custodial con firma de transacciones del lado del cliente
-- Token nativo del sistema (estándar ERC20)
-- Gestión completa de NFTs (ERC721)
-- Transferencias P2P seguras
-- Marketplace de subastas tipo eBay con lógica automática mediante smart contracts
-- Ejecución 100% on-chain sin almacenamiento de llaves privadas en servidores
+- Token nativo del sistema (ERC20) con transferencias P2P y saldo en tiempo real
+- Gestión completa de NFTs (visualizar, enviar y recibir)
+- Marketplace de subastas tipo eBay donde:
+  - Los usuarios pueden publicar NFTs
+  - Otros usuarios pueden realizar pujas
+  - Las subastas tienen tiempo límite configurable
+  - El NFT se transfiere automáticamente al ganador
+  - El pago se envía automáticamente al vendedor
+  - El vendedor puede cancelar la subasta o definir un precio objetivo de venta inmediata
 
 Esta solución garantiza seguridad, descentralización, transparencia y control total de los activos por parte del usuario.
 
@@ -92,15 +96,18 @@ Infraestructura:
 4. Visualiza, envía y recibe NFTs dentro del ecosistema
 5. Participa en subastas
 
-##### Creador de NFTs
-1. Mintea nuevos NFTs
-2. Publica activos en subasta
-3. Recibe pagos automáticamente al finalizar
+##### Creador / Vendedor de NFTs
+1. Mintea un NFT
+2. Define precio inicial, duración y precio objetivo
+3. Publica la subasta
+4. Puede cancelarla antes de finalizar
+5. Recibe automáticamente el pago si se vende
 
 ##### Comprador / Postor
 1. Explora el marketplace
-2. Realiza pujas
-3. Si gana la subasta, recibe automáticamente el NFT
+2. Realiza pujas sobre NFTs
+3. Espera el cierre automático de la subasta
+4. Si gana, el NFT se transfiere automáticamente a su wallet
 
 ---
 
