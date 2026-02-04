@@ -16,27 +16,42 @@
 #### 1. Descripción del Problema y Solución Software
 
 ##### Problema
-Actualmente los usuarios que intercambian activos digitales dependen de plataformas centralizadas que:
-- Custodian los fondos
-- Cobran altas comisiones
-- Presentan riesgos de seguridad
-- No garantizan verdadera propiedad de los activos
+Actualmente el intercambio de activos digitales (tokens y NFTs) se realiza principalmente a través de plataformas centralizadas que custodian los fondos de los usuarios.  
+Este enfoque genera múltiples inconvenientes:
+
+- Pérdida de control sobre los activos
+- Altas comisiones por intermediación
+- Riesgos de seguridad y hackeos
+- Falta de transparencia en las transacciones
+- Dependencia de terceros para validar operaciones
+
+Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales.
 
 ##### Solución Propuesta
-Se desarrollará una aplicación web descentralizada (DApp) sobre Ethereum que permita:
-- Wallet no custodial
-- Token nativo
-- Gestión de NFTs
-- Marketplace de subastas tipo eBay
+Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre en un único ecosistema:
+
+- Wallet no custodial con firma de transacciones del lado del cliente
+- Token nativo del sistema (estándar ERC20)
+- Gestión completa de NFTs (ERC721)
+- Transferencias P2P seguras
+- Marketplace de subastas tipo eBay con lógica automática mediante smart contracts
+- Ejecución 100% on-chain sin almacenamiento de llaves privadas en servidores
+
+Esta solución garantiza seguridad, descentralización, transparencia y control total de los activos por parte del usuario.
+
+---
 
 #### 2. Personas y roles del proyecto
+
 | Nombre | Rol | Responsabilidades |
 |--------|-------|------------------|
-| Ana Sofia Alfonso Moncada | UX Designer | Interaction Design |
-| Juan Nicolás Vasquez Ocampo | QA | Testing |
-| Mateo Garcia Carreño | Frontend | UI implementation and visual design |
-| Mateo Sanz Medina | Backend | Integration |
-| Samuel Henao Castrillón | Backend | API development |
+| Ana Sofia Alfonso Moncada | UX Designer | Interaction Design and user experience |
+| Juan Nicolás Vasquez Ocampo | QA | Testing and validation of requirements |
+| Mateo Garcia Carreño | Frontend | UI implementation and Web3 integration |
+| Mateo Sanz Medina | Backend | System integration and services |
+| Samuel Henao Castrillón | Backend | Smart contract integration and server-side logic |
+
+---
 
 #### 3. Público Objetivo y Contexto
 
@@ -44,37 +59,61 @@ Se desarrollará una aplicación web descentralizada (DApp) sobre Ethereum que p
 - Traders de NFTs
 - Creadores digitales
 - Coleccionistas
-- Usuarios Web3
+- Usuarios interesados en Web3 y blockchain
+
+##### Usuarios secundarios
+- Desarrolladores blockchain
+- Startups que deseen utilizar el token del ecosistema
 
 ##### Contexto tecnológico
 El sistema interactúa con:
-- Navegadores web
-- MetaMask
-- Red Ethereum (Testnet)
+
+Hardware:
+- Computadores personales
+- Dispositivos móviles
+
+Software:
+- Navegadores web (Chrome, Brave, Firefox)
+- Wallets como MetaMask o WalletConnect
+
+Infraestructura:
+- Smart Contracts desplegados en Ethereum Testnet
 
 <img width="1174" height="285" alt="image" src="https://github.com/user-attachments/assets/55c91fd8-6b2c-4f34-8c02-dc96b87405c1" />
 
-#### 4. Proceso de Interaccion
+---
+
+#### 4. Proceso de Interacción
 
 ##### Usuario estándar
-1. Conecta su wallet
-2. Visualiza saldo
-3. Envía tokens
-4. Gestiona NFTs
+1. Conecta su wallet al sistema
+2. Visualiza saldo de tokens
+3. Envía y recibe tokens P2P
+4. Visualiza, envía y recibe NFTs dentro del ecosistema
 5. Participa en subastas
 
-##### Creador
-1. Mintea NFT
-2. Publica subasta
-3. Recibe pagos automáticamente
+##### Creador de NFTs
+1. Mintea nuevos NFTs
+2. Publica activos en subasta
+3. Recibe pagos automáticamente al finalizar
+
+##### Comprador / Postor
+1. Explora el marketplace
+2. Realiza pujas
+3. Si gana la subasta, recibe automáticamente el NFT
+
+---
 
 #### 5. Glosario
-- **Blockchain:** Registro distribuido inmutable
-- **Smart Contract:** Programa ejecutado en Ethereum
-- **Wallet:** Billetera criptográfica
-- **NFT:** Token no fungible
-- **Gas:** Costo de transacción en la red
 
+- **Blockchain:** Registro distribuido e inmutable de transacciones
+- **Smart Contract:** Programa que ejecuta reglas automáticamente en la blockchain
+- **Wallet:** Billetera digital para firmar y enviar transacciones
+- **DApp:** Aplicación descentralizada que opera sobre blockchain
+- **Token (ERC20):** Activo digital fungible
+- **NFT (ERC721):** Activo digital único no fungible
+- **MetaMask:** Wallet no custodial para interactuar con Ethereum
+- **Gas:** Costo computacional por ejecutar transacciones en la red
 
 
 > ### [Determinación de necesidades](#)
