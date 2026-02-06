@@ -1,6 +1,6 @@
 # 1. Descripción del Problema y Solución Software
 
-##Problema
+## Problema
 Actualmente el intercambio de activos digitales (tokens y NFTs) se realiza principalmente a través de plataformas centralizadas que custodian los fondos de los usuarios.  
 Este enfoque genera múltiples inconvenientes:
 
