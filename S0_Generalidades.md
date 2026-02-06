@@ -35,10 +35,10 @@ Esta solución garantiza seguridad, descentralización, transparencia y control 
 | Nombre | Rol | Responsabilidades |
 |--------|-------|------------------|
 | Ana Sofia Alfonso Moncada | UX Designer | Interaction Design and user experience |
-| Juan Nicolás Vasquez Ocampo | QA | Testing and validation of requirements |
+| Juan Nicolás Vasquez Ocampo | SCRUM MASTER | Leadership and team management |
 | Mateo Garcia Carreño | Frontend | UI implementation and Web3 integration |
-| Mateo Sanz Medina | Backend | System integration and services |
-| Samuel Henao Castrillón | Backend | Smart contract integration and server-side logic |
+| Mateo Sanz Medina | Backend & QA | System integration and services |
+| Samuel Henao Castrillón | Backend & QA| Smart contract integration and server-side logic |
 
 ---
 
