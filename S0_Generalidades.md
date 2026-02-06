@@ -1,6 +1,6 @@
-#### 1. Descripción del Problema y Solución Software
+# 1. Descripción del Problema y Solución Software
 
-##### Problema
+##Problema
 Actualmente el intercambio de activos digitales (tokens y NFTs) se realiza principalmente a través de plataformas centralizadas que custodian los fondos de los usuarios.  
 Este enfoque genera múltiples inconvenientes:
 
@@ -12,7 +12,7 @@ Este enfoque genera múltiples inconvenientes:
 
 Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales.
 
-##### Solución Propuesta
+## Solución Propuesta
 Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre:
 
 - Wallet no custodial con firma de transacciones del lado del cliente
@@ -30,7 +30,7 @@ Esta solución garantiza seguridad, descentralización, transparencia y control 
 
 ---
 
-#### 2. Personas y roles del proyecto
+#2. Personas y roles del proyecto
 
 | Nombre | Rol | Responsabilidades |
 |--------|-------|------------------|
@@ -42,19 +42,19 @@ Esta solución garantiza seguridad, descentralización, transparencia y control 
 
 ---
 
-#### 3. Público Objetivo y Contexto
+# 3. Público Objetivo y Contexto
 
-##### Usuarios principales
+## Usuarios principales
 - Traders de NFTs
 - Creadores digitales
 - Coleccionistas
 - Usuarios interesados en Web3 y blockchain
 
-##### Usuarios secundarios
+## Usuarios secundarios
 - Desarrolladores blockchain
 - Startups que deseen utilizar el token del ecosistema
 
-##### Contexto tecnológico
+## Contexto tecnológico
 El sistema interactúa con:
 
 Hardware:
@@ -67,28 +67,29 @@ Software:
 
 Infraestructura:
 - Smart Contracts desplegados en Ethereum Testnet
+- Servicio IPFS
 
 <img width="1174" height="285" alt="image" src="https://github.com/user-attachments/assets/55c91fd8-6b2c-4f34-8c02-dc96b87405c1" />
 
 ---
 
-#### 4. Proceso de Interacción
+# 4. Proceso de Interacción
 
-##### Usuario estándar
+## Usuario estándar
 1. Conecta su wallet al sistema
 2. Visualiza saldo de tokens
 3. Envía y recibe tokens P2P
 4. Visualiza, envía y recibe NFTs dentro del ecosistema
 5. Participa en subastas
 
-##### Creador / Vendedor de NFTs
+## Creador / Vendedor de NFTs
 1. Mintea un NFT
 2. Define precio inicial, duración y precio objetivo
 3. Publica la subasta
 4. Puede cancelarla antes de finalizar
 5. Recibe automáticamente el pago si se vende
 
-##### Comprador / Postor
+## Comprador / Postor
 1. Explora el marketplace
 2. Realiza pujas sobre NFTs
 3. Espera el cierre automático de la subasta
@@ -96,7 +97,7 @@ Infraestructura:
 
 ---
 
-#### 5. Glosario
+# 5. Glosario
 
 - **Blockchain:** Registro distribuido e inmutable de transacciones
 - **Smart Contract:** Programa que ejecuta reglas automáticamente en la blockchain
