@@ -30,7 +30,7 @@ Esta solución garantiza seguridad, descentralización, transparencia y control 
 
 ---
 
-#2. Personas y roles del proyecto
+# 2. Personas y roles del proyecto
 
 | Nombre | Rol | Responsabilidades |
 |--------|-------|------------------|
