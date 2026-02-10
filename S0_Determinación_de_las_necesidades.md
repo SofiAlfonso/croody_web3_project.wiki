@@ -184,12 +184,38 @@ Evidencias:
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/e98fc049-3842-439d-9a84-9f0ff5ba02fa" />
 
 
-El tercer acercamiento se dio durante la clase presencial realizada el 04/02/2026, en este espacio pudimos iniciar la creación del User Story Mapping y crear herramientas como el mapa de empatía que nos ayudó a comprender el `dolor` de nuestros usuarios y público objetivo, aproximándonos a un entendimiento más profundo de sus necesidades y por ende de lo que la aplicación debía satisfacer. En este espacio participó todo el equipo exceptuando el P.O.
+### 3. Profundización en las necesidades del usuario – User Story Mapping y mapa de empatía
+
+Fecha: 04/02/2026
+Modalidad: Clase presencial
+Participantes: Equipo de desarrollo (sin participación del Product Owner)
+Técnicas utilizadas:
+* User Story Mapping
+* Mapa de empatía
+
+Durante esta sesión presencial se inició la construcción del User Story Mapping, lo cual permitió organizar las funcionalidades desde la perspectiva del usuario y priorizarlas de acuerdo con el valor que aportan.
+
+Adicionalmente, se elaboró un mapa de empatía, herramienta que facilitó la identificación del dolor, necesidades y expectativas del público objetivo. Este ejercicio contribuyó a un entendimiento más profundo del usuario, fortaleciendo la definición de los requisitos funcionales que el sistema debía satisfacer.
+
+Evidencias:
+
+* Fotografías del User Story Mapping
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4a043b0d-9c21-416a-8de1-70edb6f4349e" />
+
+* Mapa de empatía elaborado por el equipo
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/58ea24b3-025b-45d1-8221-e79a4c783132" />
 
-Finalmente, los requisitos funcionales fueron definidos luego de la realización del user story mapping a cargo de Ana Sofia Alfonso M. y se compartieron durante una reunión grupal para aprobarlos el 10/02/2026. 
+### 4. Definición y validación final de los requisitos funcionales
 
+Fecha: 10/02/2026
+Modalidad: Reunión grupal
+Responsable: Ana Sofía Alfonso M.
+Participantes: Equipo de desarrollo
+
+Finalmente, a partir del User Story Mapping y los insumos recolectados en las etapas anteriores, se realizó la redacción final de los requisitos funcionales. Estos fueron socializados con el equipo durante una reunión grupal, en la cual se revisaron y aprobaron de manera conjunta.
+
+Evidencias:
+* Registro fotográfico de la reunión de validación
 <img width="1131" height="652" alt="image" src="https://github.com/user-attachments/assets/14285509-aec9-49b2-97fd-0fd0336423c6" />
 
 # Análisis de la competencia
