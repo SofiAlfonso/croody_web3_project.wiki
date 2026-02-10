@@ -66,7 +66,7 @@ Al cerrar la Auction:
   ProjectToken ──▶ se transfiere al seller
 ```
 
-(Pendiente: elaborar diagrama de clases o entidad-relación formal en draw.io / Miro y subir la imagen acá)
+![Diagrama de Dominio](diagramaDominio.png)
 
 ---
 
@@ -145,4 +145,4 @@ Los metadatos de los NFTs van a IPFS porque guardar imágenes directamente en la
 
 Se eligió Solidity como lenguaje de contratos porque es el estándar de Ethereum y tiene buena documentación, y Hardhat como entorno de desarrollo porque permite compilar, probar y desplegar todo desde un solo lugar.
 
-(Pendiente: elaborar diagrama de componentes formal en draw.io / Miro y subir la imagen acá. El diagrama de texto de arriba sirve como referencia para construirlo)
+![Diagrama de Componentes](diagramaComponentes.png)
