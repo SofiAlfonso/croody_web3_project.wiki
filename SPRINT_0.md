@@ -17,6 +17,6 @@
 
 > ### [User Story Mapping y Backlog del Producto](#)
 
-## [Diseño de la Arquitectura](#)
+## [Diseño de la Arquitectura](S0_Arquitectura)
 
 ## [Diseño de Interfaces](#)
