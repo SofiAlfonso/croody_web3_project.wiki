@@ -177,7 +177,7 @@ Evidencias:
 <img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 13 p m" src="https://github.com/user-attachments/assets/02fb7b74-c908-44c3-9ea1-2337e70cda5a" />
 <img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 32 p m" src="https://github.com/user-attachments/assets/f58e943e-244e-4704-b3f6-20b7d3b58d9d" />
 
-*Mockups compartidos y discutidos durante la sesión
+* Mockups compartidos y discutidos durante la sesión
 
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/eabdb140-6483-47da-b238-de843b50773e" />
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/9b56d08f-1c9c-4dcc-b9b5-7e96518e2e7b" />
