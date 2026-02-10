@@ -46,9 +46,11 @@ Esta solución proporciona seguridad, descentralización, trazabilidad y control
 
 # 2. Personas y roles del proyecto
 
-| Nombre | Rol | Responsabilidades |
+| Nombre | Rol | Responsabilidades | Foto |
 |--------|-------|------------------|
 | Ana Sofia Alfonso Moncada | UX Designer | Interaction Design and user experience |
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/570c203d-456a-4619-9ee4-ffb3dcb86068" /> |
+
 | Juan Nicolás Vasquez Ocampo | SCRUM MASTER | Leadership and team management |
 | Mateo Garcia Carreño | Frontend | UI implementation and Web3 integration |
 | Mateo Sanz Medina | Backend & QA | System integration and services |
