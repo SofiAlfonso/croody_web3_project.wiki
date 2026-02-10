@@ -132,7 +132,7 @@ RF-40. Firma obligatoria de transacciones
 
 ## Proceso
 
-Para el proceso de definición de los requisitos funcionales se realizó una primera aproximación mediante un **Brainstorming** basado en un documento que el P.O nos compartió, esta lluvia de ideas se dio durante la primera weekly del equipo, en la cual  participamos todos los miembros exceptuando al P.O. Allí pudimos poner en contraste la definición que cada uno tenía del proyecto y logramos llegar a la redacción de Casos de uso básico sobre los cuáles se fueron construyendo los requisitos.
+Para el proceso de definición de los requisitos funcionales se realizó una primera aproximación mediante un **Brainstorming** basado en un [documento](https://eafit-my.sharepoint.com/:b:/g/personal/asalfonsom_eafit_edu_co/IQDWsvt4eSP_TocvE1dSRqkFAY49tmgorlL1dzovR70RNuo?e=GR5alG) que el P.O nos compartió, esta lluvia de ideas se dio durante la primera weekly del equipo, en la cual  participamos todos los miembros exceptuando al P.O. Allí pudimos poner en contraste la definición que cada uno tenía del proyecto y logramos llegar a la redacción de Casos de uso básico sobre los cuáles se fueron construyendo los requisitos.
 
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/7e307968-bc7a-4aa1-8cac-040ccbe2a539" />
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4664f3a3-8c12-4b1c-a24d-c6e8506716d2" />
@@ -150,6 +150,7 @@ El tercer acercamiento se dio durante la clase presencial realizada el 04/02/202
 <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/58ea24b3-025b-45d1-8221-e79a4c783132" />
 
 Finalmente, los requisitos funcionales fueron definidos luego de la realización del user story mapping a cargo de Ana Sofia Alfonso M. y se compartieron durante una reunión grupal para aprobarlos el 10/02/2026. 
+
 ![PHOTO-2026-02-10-11-47-00](https://github.com/user-attachments/assets/e3f8752f-5fd7-4537-8ab9-e521efac83b1)
 
 
