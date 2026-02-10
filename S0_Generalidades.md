@@ -58,22 +58,30 @@ Esta solución proporciona seguridad, descentralización, trazabilidad y control
 
 # 3. Público Objetivo y Contexto
 
-## Usuarios principales
+## Público objetivo
 
-### Usuario estándar
-Persona que utiliza la aplicación principalmente como una billetera digital para administrar sus activos criptográficos.  
-Interactúa con el sistema para consultar su saldo, enviar y recibir tokens, y gestionar sus NFTs de forma segura.  
-No necesariamente participa activamente en el mercado, pero requiere una experiencia sencilla y confiable.
+La plataforma está diseñada para ser accesible a **cualquier persona** que disponga de un navegador web moderno y una wallet compatible (como MetaMask). No existen restricciones de acceso ni procesos de registro tradicionales: cualquier usuario con una dirección Ethereum puede conectarse y utilizar todas las funcionalidades del ecosistema.
+
+Dentro de la plataforma, los usuarios adoptan de forma natural uno o varios de los siguientes roles según su interacción con el sistema. Estos roles **no son excluyentes**: un mismo usuario puede actuar como creador, comprador y gestor de su wallet simultáneamente.
+
+## Roles dentro de la plataforma
+
+### Usuario / Gestor de wallet
+Cualquier persona que se conecta a la plataforma y utiliza su billetera digital para administrar activos criptográficos.
+Interactúa con el sistema para consultar su saldo, enviar y recibir tokens, y gestionar sus NFTs de forma segura.
+Es el rol base que todo usuario asume al conectar su wallet, independientemente de si participa o no en el marketplace.
 
 ### Creador de NFTs
-Artistas, diseñadores, músicos o desarrolladores que generan contenido digital propio y desean comercializarlo como coleccionables digitales.  
-Utilizan la plataforma para mintear NFTs, publicarlos en subastas y recibir pagos automáticos sin intermediarios.  
+Artistas, diseñadores, músicos, desarrolladores o cualquier usuario que decida generar contenido digital propio y tokenizarlo como coleccionable.
+Utilizan la plataforma para mintear NFTs, publicarlos en subastas y recibir pagos automáticos sin intermediarios.
 Buscan autonomía, trazabilidad de propiedad y monetización directa de su trabajo.
 
 ### Comprador / Postor
-Usuarios interesados en adquirir NFTs por colección, inversión o uso personal.  
-Exploran el marketplace, analizan activos disponibles y realizan pujas en subastas.  
+Cualquier usuario interesado en adquirir NFTs por colección, inversión o uso personal.
+Exploran el marketplace, analizan activos disponibles y realizan pujas en subastas.
 Requieren transparencia en precios, seguridad en las transacciones y transferencia automática de propiedad.
+
+> **Nota:** Dado que la plataforma opera bajo el paradigma Web3, no existe un rol de administrador centralizado. La lógica de negocio se ejecuta mediante smart contracts y las reglas del sistema son transparentes e iguales para todos los participantes.
 
 ## Usuarios secundarios
 
@@ -202,3 +210,43 @@ Flujo de interacción:
 - **Testnet:** Red de prueba de Ethereum utilizada para desarrollar y validar aplicaciones sin usar dinero real.
 
 - **Gas:** Costo computacional necesario para ejecutar operaciones y transacciones en la blockchain de Ethereum.
+
+- **Ethereum:** Plataforma blockchain descentralizada de código abierto que permite la creación y ejecución de smart contracts y aplicaciones descentralizadas.
+
+- **Solidity:** Lenguaje de programación orientado a objetos utilizado para escribir smart contracts en la red Ethereum y blockchains compatibles con la EVM.
+
+- **EVM (Ethereum Virtual Machine):** Entorno de ejecución aislado donde se procesan los smart contracts en la red Ethereum, garantizando determinismo y seguridad.
+
+- **Minting (Acuñación):** Proceso de crear un nuevo token o NFT y registrarlo en la blockchain, asignándole un identificador único y un propietario inicial.
+
+- **Llave privada (Private Key):** Clave criptográfica secreta que permite al usuario firmar transacciones y demostrar la propiedad de una dirección blockchain. Nunca debe ser compartida.
+
+- **Llave pública (Public Key):** Clave criptográfica derivada de la llave privada que se utiliza para generar la dirección del usuario y verificar firmas digitales.
+
+- **Dirección (Address):** Identificador único derivado de la llave pública que funciona como cuenta dentro de la blockchain para enviar y recibir activos.
+
+- **Wei / Gwei:** Unidades de medida de Ether. Wei es la unidad mínima (1 ETH = 10^18 Wei) y Gwei es una unidad intermedia comúnmente usada para expresar costos de gas.
+
+- **ABI (Application Binary Interface):** Especificación que define cómo interactuar con un smart contract desde el exterior, describiendo sus funciones, parámetros y tipos de datos.
+
+- **Web3:** Paradigma de internet descentralizado donde los usuarios interactúan directamente con protocolos blockchain, manteniendo la propiedad de sus datos y activos sin depender de intermediarios centralizados.
+
+- **WalletConnect:** Protocolo abierto que permite conectar wallets móviles con aplicaciones descentralizadas mediante escaneo de código QR o enlaces profundos.
+
+- **Firma digital (Digital Signature):** Mecanismo criptográfico mediante el cual un usuario autoriza una transacción usando su llave privada, sin necesidad de revelarla.
+
+- **On-chain:** Datos o transacciones que se registran y almacenan directamente en la blockchain, garantizando inmutabilidad y verificabilidad pública.
+
+- **Off-chain:** Datos o procesos que ocurren fuera de la blockchain, como almacenamiento en IPFS o cálculos en servidores externos, usados para reducir costos de gas.
+
+- **Metadata (Metadatos):** Información descriptiva asociada a un NFT (nombre, descripción, imagen, atributos) que generalmente se almacena en IPFS y se referencia desde el smart contract.
+
+- **Token URI:** Referencia almacenada en el smart contract de un NFT que apunta a la ubicación de sus metadatos, típicamente una URL de IPFS.
+
+- **Hardhat:** Entorno de desarrollo para Ethereum que facilita la compilación, prueba, depuración y despliegue de smart contracts en redes locales y testnets.
+
+- **Ethers.js:** Librería de JavaScript que permite a las aplicaciones web interactuar con la blockchain de Ethereum, enviar transacciones y consultar datos de smart contracts.
+
+- **Hash:** Resultado de una función criptográfica que convierte datos de cualquier tamaño en una cadena de longitud fija, utilizado en blockchain para identificar bloques, transacciones y direcciones.
+
+- **Nodo:** Computador que participa en la red blockchain almacenando una copia del registro distribuido y validando transacciones según las reglas del protocolo de consenso.
