@@ -208,8 +208,11 @@ Evidencias:
 ### 4. Definición y validación final de los requisitos funcionales
 
 Fecha: 10/02/2026
+
 Modalidad: Reunión grupal
+
 Responsable: Ana Sofía Alfonso M.
+
 Participantes: Equipo de desarrollo
 
 Finalmente, a partir del User Story Mapping y los insumos recolectados en las etapas anteriores, se realizó la redacción final de los requisitos funcionales. Estos fueron socializados con el equipo durante una reunión grupal, en la cual se revisaron y aprobaron de manera conjunta.
