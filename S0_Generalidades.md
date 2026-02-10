@@ -49,30 +49,30 @@ Esta solución proporciona seguridad, descentralización, trazabilidad y control
 ### Ana Sofia Alfonso Moncada 
 UX Designer
 > Interaction Design and user experience 
-<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/570c203d-456a-4619-9ee4-ffb3dcb86068" /> 
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/570c203d-456a-4619-9ee4-ffb3dcb86068" /> 
 
 ### Juan Nicolás Vasquez Ocampo 
 SCRUM MASTER
 > Leadership and team management 
-<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/6e2a003b-42ba-4caa-b233-e4727410a759" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/6e2a003b-42ba-4caa-b233-e4727410a759" />
 
 
 ### Mateo Garcia Carreño 
 Frontend
 > UI implementation and Web3 integration 
-<img width="959" height="1280" alt="image" src="https://github.com/user-attachments/assets/f9c6542d-7f80-4a4f-9753-9f17982bbb14" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/f9c6542d-7f80-4a4f-9753-9f17982bbb14" />
 
 
 ### Mateo Sanz Medina
 Backend & QA
 > System integration and services
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0b1aab8-f1c5-4ec8-9d60-a868a2278108" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/d0b1aab8-f1c5-4ec8-9d60-a868a2278108" />
 
 
 ### Samuel Henao Castrillón
 Backend & QA
 > Smart contract integration and server-side logic 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2158f645-51e0-4927-a3d3-aeb27c0e3767" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/2158f645-51e0-4927-a3d3-aeb27c0e3767" />
 
 
 ---
