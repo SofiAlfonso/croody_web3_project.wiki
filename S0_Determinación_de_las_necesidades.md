@@ -21,34 +21,36 @@ RF-05. Visualización de metadata del NFT
 RF-06. Detalle de NFT
 > El usuario debe poder acceder a una vista detallada de un NFT específico.
  
-### 3.	Creación (mint) de NFTs
-RF-07. Carga de recursos del NFT
-> El sistema debe permitir al usuario cargar los archivos necesarios para la creación de un NFT (imagen y datos descriptivos) mediante un formulario.
+RF-07. Enviar NFT
+El sistema debe permitir a un usuario enviar un NFT propio a la wallet de otro usuario.
 
-RF-08. Almacenamiento en IPFS
+ 
+### 3.	Creación (mint) de NFTs
+RF-08. Carga de recursos del NFT
+>El sistema debe permitir al usuario cargar los archivos necesarios para la creación de un NFT (imagen y datos descriptivos) mediante un formulario.
+
+RF-09. Almacenamiento en IPFS
 > La aplicación debe almacenar los recursos y la metadata del NFT en IPFS y obtener su identificador (hash).
 
-RF-09. Creación del NFT en blockchain
+RF-10. Creación del NFT en blockchain
 > El sistema debe permitir al usuario crear (mintear) un NFT registrando su referencia (tokenURI) en un smart contract.
 
-RF-10. Confirmación visual de creación de NFT
+RF-11. Confirmación visual de creación de NFT
 > La aplicación debe mostrar una confirmación visual cuando el NFT haya sido creado exitosamente.
  
 ### 4.	Marketplace y exploración de NFTs
-RF-11. Pantalla de inicio (Home)
+RF-12. Pantalla de inicio (Home)
 > El sistema debe mostrar una pantalla de inicio donde se presenten NFTs destacados y subastas activas.
 
-RF-12. Exploración de NFTs
+RF-13. Exploración de NFTs
 > El sistema debe permitir a los usuarios visualizar NFTs disponibles en el marketplace.
 
-RF-13. Visualización de información del marketplace
+RF-14. Visualización de información del marketplace
 > Para cada NFT listado, la aplicación debe mostrar información relevante como precio, estado y propietario actual.
 
-RF-14. Filtrado y búsqueda
+RF-15. Filtrado y búsqueda
 > El sistema debe permitir filtrar y buscar NFTs según criterios definidos (ej. categoría, estado o creador).
 
-RF-15. Compra directa de NFT
-> El sistema debe permitir a un usuario comprar un NFT a un precio fijo definido por el vendedor, mediante una transacción firmada con su wallet.
  
 ### 5.	Subastas de NFTs
 RF-16. Creación de subasta
@@ -130,19 +132,56 @@ RF-39. Sincronización con IPFS
 RF-40. Firma obligatoria de transacciones
 > Toda acción que modifique el estado de la blockchain debe requerir la firma explícita del usuario.
 
-## Proceso
+## Proceso de Elicitación de Requisitos Funcionales
 
-Para el proceso de definición de los requisitos funcionales se realizó una primera aproximación mediante un **Brainstorming** basado en un [documento](https://eafit-my.sharepoint.com/:b:/g/personal/asalfonsom_eafit_edu_co/IQDWsvt4eSP_TocvE1dSRqkFAY49tmgorlL1dzovR70RNuo?e=GR5alG) que el P.O nos compartió, esta lluvia de ideas se dio durante la primera weekly del equipo, en la cual  participamos todos los miembros exceptuando al P.O. Allí pudimos poner en contraste la definición que cada uno tenía del proyecto y logramos llegar a la redacción de Casos de uso básico sobre los cuáles se fueron construyendo los requisitos.
+Con el fin de identificar y definir los principales requisitos funcionales del sistema, se llevó a cabo un proceso de elicitación de requerimientos estructurado en varias etapas, utilizando diferentes técnicas, actores y artefactos. A continuación, se documenta el proceso a manera de bitácora, detallando las técnicas empleadas, los participantes, las fechas y las evidencias asociadas.
 
-<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/7e307968-bc7a-4aa1-8cac-040ccbe2a539" />
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4664f3a3-8c12-4b1c-a24d-c6e8506716d2" />
+### 1. Primera aproximación – Brainstorming inicial
 
+Fecha: Enero de 2026 (primera weekly del equipo)
+Modalidad: Reunión de equipo
+Participantes: Equipo de desarrollo (sin participación del Product Owner)
+Técnica utilizada: Brainstorming
 
-El segundo espacio en el que pudimos aterrizar los requisitos que la página necesita satisfacer se dio el 31/01/2026 de manera virtual junto al P.O, aquí compartimos los casos de uso con los que habíamos concluido, además de unos mocks o pantallas iniciales (no funcionales) que ayudaban a dar una idea de qué flujo tendrá el usuario dentro de la aplicación y de las funcionalidades que este va a poder realizar en el sistema. Las técnicas usadas durante este espacio pueden definirse como Entrevista y  exploración de prototipos.
+En esta primera etapa se realizó una sesión de lluvia de ideas basada en un documento de referencia compartido previamente por el Product Owner. El objetivo fue alinear la comprensión del proyecto entre los miembros del equipo y contrastar las diferentes interpretaciones sobre el alcance y funcionalidades del sistema.
+
+Durante esta sesión se identificaron ideas clave y se construyó una primera versión de casos de uso básicos, los cuales sirvieron como insumo inicial para la posterior definición de los requisitos funcionales.
+
+Evidencias:
+
+* [Documento base compartido por el P.O.](https://eafit-my.sharepoint.com/:b:/g/personal/asalfonsom_eafit_edu_co/IQDWsvt4eSP_TocvE1dSRqkFAY49tmgorlL1dzovR70RNuo?e=L7BM8f)
+
+* Notas resultantes del brainstorming.
+
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/07919852-b2f4-4ad1-9e6f-d0e326730d5c" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/83e18b50-d4e5-4f44-8ce5-ef465cbf455a" />
+
+### 2. Refinamiento de requisitos – Entrevista y exploración de prototipos
+
+Fecha: 31/01/2026
+Modalidad: Reunión virtual
+Participantes: Equipo de desarrollo y Product Owner
+Técnicas utilizadas:
+* Entrevista
+* Exploración de prototipos (mockups no funcionales)
+
+En este segundo espacio se presentó al Product Owner el conjunto de casos de uso definidos durante la fase anterior, junto con una serie de pantallas iniciales (mockups) que representaban de manera visual el flujo del usuario dentro de la aplicación.
+
+A través de la entrevista con el P.O. y la exploración de los prototipos, se validaron funcionalidades, se aclararon dudas sobre el comportamiento esperado del sistema y se identificaron ajustes necesarios en los flujos propuestos. Esta etapa permitió aterrizar los requisitos desde la perspectiva del negocio y del usuario final.
+
+Evidencias:
+
+* Capturas de la reunión virtual
 
 <img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 43 59 p m" src="https://github.com/user-attachments/assets/ca9ba653-abaa-45ab-8ab0-073dd3600b38" />
 <img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 13 p m" src="https://github.com/user-attachments/assets/02fb7b74-c908-44c3-9ea1-2337e70cda5a" />
 <img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 32 p m" src="https://github.com/user-attachments/assets/f58e943e-244e-4704-b3f6-20b7d3b58d9d" />
+
+*Mockups compartidos y discutidos durante la sesión
+
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/eabdb140-6483-47da-b238-de843b50773e" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/9b56d08f-1c9c-4dcc-b9b5-7e96518e2e7b" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/e98fc049-3842-439d-9a84-9f0ff5ba02fa" />
 
 
 El tercer acercamiento se dio durante la clase presencial realizada el 04/02/2026, en este espacio pudimos iniciar la creación del User Story Mapping y crear herramientas como el mapa de empatía que nos ayudó a comprender el `dolor` de nuestros usuarios y público objetivo, aproximándonos a un entendimiento más profundo de sus necesidades y por ende de lo que la aplicación debía satisfacer. En este espacio participó todo el equipo exceptuando el P.O.
@@ -151,7 +190,10 @@ El tercer acercamiento se dio durante la clase presencial realizada el 04/02/202
 
 Finalmente, los requisitos funcionales fueron definidos luego de la realización del user story mapping a cargo de Ana Sofia Alfonso M. y se compartieron durante una reunión grupal para aprobarlos el 10/02/2026. 
 
-![PHOTO-2026-02-10-11-47-00](https://github.com/user-attachments/assets/e3f8752f-5fd7-4537-8ab9-e521efac83b1)
+<img width="1131" height="652" alt="image" src="https://github.com/user-attachments/assets/14285509-aec9-49b2-97fd-0fd0336423c6" />
+
+# Análisis de la competencia
+
 
 
  
