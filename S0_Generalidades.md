@@ -83,30 +83,30 @@ Pueden integrarse al ecosistema para extender funcionalidades, auditar contratos
 ### Startups o comunidades Web3
 Organizaciones interesadas en utilizar el token o el marketplace como base para sus propios proyectos digitales o económicos.
 
-<img width="1184" height="416" alt="image" src="https://github.com/user-attachments/assets/1edcf0ea-7075-45c8-89b4-ae8883f6ff3d" />
-
-
 ---
 
 ## Contexto tecnológico
 
-El sistema operará completamente en un entorno Web3, interactuando con los siguientes componentes:
+El sistema se implementará como una aplicación descentralizada (DApp) bajo el paradigma Web3, donde la lógica de negocio se ejecuta principalmente en la blockchain y los usuarios mantienen el control directo de sus activos mediante wallets no custodiales.  
+Para su funcionamiento, la plataforma interactúa con los siguientes componentes tecnológicos:
 
 ### Hardware
-- Computadores personales y portátiles para uso web completo
-- Dispositivos móviles para acceso ligero y consulta de activos
+- **Computadores personales y portátiles:** dispositivos principales para acceder a la aplicación web con todas sus funcionalidades, como gestión de tokens, creación de NFTs y participación en subastas.
+- **Dispositivos móviles:** permiten el acceso ligero para consulta de saldos, visualización de activos y seguimiento de subastas desde cualquier ubicación.
 
 ### Software
-- Navegadores web modernos (Chrome, Brave, Firefox)
-- Wallets como MetaMask o WalletConnect para autenticación y firma de transacciones
-- Frontend desarrollado como DApp usando tecnologías Web3
+- **Navegadores web modernos (Chrome, Brave, Firefox):** entorno de ejecución de la DApp, donde se carga la interfaz gráfica y se establece la conexión con la blockchain.
+- **Wallets como MetaMask o WalletConnect:** herramientas de autenticación y firma criptográfica que permiten a los usuarios aprobar transacciones de forma segura sin exponer sus llaves privadas.
+- **Frontend Web3 (DApp):** interfaz desarrollada con tecnologías web que conecta al usuario con los smart contracts mediante librerías blockchain, permitiendo enviar transacciones y consultar información on-chain.
 
 ### Infraestructura blockchain
-- Smart Contracts desplegados en Ethereum Testnet para ejecutar la lógica del negocio
-- Red Ethereum para almacenamiento inmutable y validación de transacciones
-- IPFS para almacenamiento descentralizado de metadatos y archivos de NFTs
+- **Smart Contracts:** programas desplegados en Ethereum que implementan la lógica del negocio, incluyendo el token ERC20, la gestión de NFTs (ERC721) y el marketplace de subastas.
+- **Red Ethereum (Testnet):** red descentralizada donde se almacenan las transacciones y estados del sistema, garantizando inmutabilidad, seguridad y transparencia durante el desarrollo y pruebas.
+- **IPFS:** sistema de almacenamiento distribuido utilizado para guardar archivos y metadatos de los NFTs, evitando depender de servidores centralizados.
 
-<img width="1174" height="285" alt="image" src="https://github.com/user-attachments/assets/55c91fd8-6b2c-4f34-8c02-dc96b87405c1" />
+
+<img width="1071" height="410" alt="image" src="https://github.com/user-attachments/assets/44f2f8c3-4910-46d9-939a-17955baf213a" />
+
 
 ---
 
