@@ -10,23 +10,37 @@ Este enfoque genera múltiples inconvenientes:
 - Falta de transparencia en las transacciones
 - Dependencia de terceros para validar operaciones
 
-Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales.
+Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales y poder interactuar directamente con la blockchain sin intermediarios.
 
 ## Solución Propuesta
-Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre:
+Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre en un único ecosistema los principales servicios necesarios para la gestión de activos digitales.
 
-- Wallet no custodial con firma de transacciones del lado del cliente
-- Token nativo del sistema (ERC20) con transferencias P2P y saldo en tiempo real
-- Gestión completa de NFTs (visualizar, enviar y recibir)
-- Marketplace de subastas tipo eBay donde:
-  - Los usuarios pueden publicar NFTs
-  - Otros usuarios pueden realizar pujas
-  - Las subastas tienen tiempo límite configurable
-  - El NFT se transfiere automáticamente al ganador
-  - El pago se envía automáticamente al vendedor
-  - El vendedor puede cancelar la subasta o definir un precio objetivo de venta inmediata
+La plataforma contará con los siguientes módulos:
 
-Esta solución garantiza seguridad, descentralización, transparencia y control total de los activos por parte del usuario.
+### Wallet no custodial
+Permite a los usuarios conectar su billetera (MetaMask o WalletConnect) y firmar transacciones localmente desde el navegador.  
+El sistema nunca almacena ni gestiona llaves privadas, garantizando seguridad y soberanía total del usuario sobre sus fondos.
+
+### Token nativo (ERC20)
+Se implementará una moneda digital propia del proyecto que funcionará como medio de intercambio dentro del ecosistema.  
+Los usuarios podrán consultar su saldo en tiempo real y realizar transferencias P2P entre direcciones blockchain.
+
+### Gestión de NFTs (ERC721)
+Los usuarios podrán visualizar, enviar y recibir coleccionables digitales directamente desde su wallet.  
+Los metadatos de los NFTs se almacenarán en IPFS para garantizar descentralización y disponibilidad.
+
+### Marketplace de subastas
+Se integrará un mercado tipo eBay especializado en NFTs donde:
+- Los vendedores pueden publicar activos
+- Los compradores pueden realizar pujas
+- Las subastas tienen duración configurable
+- El NFT se transfiere automáticamente al ganador
+- El pago se envía automáticamente al vendedor
+- Se permite cancelación o venta inmediata por precio objetivo
+
+Toda la lógica será ejecutada mediante smart contracts, eliminando intermediarios y garantizando transparencia.
+
+Esta solución proporciona seguridad, descentralización, trazabilidad y control total de los activos digitales por parte de los usuarios.
 
 ---
 
@@ -45,29 +59,49 @@ Esta solución garantiza seguridad, descentralización, transparencia y control 
 # 3. Público Objetivo y Contexto
 
 ## Usuarios principales
-- Traders de NFTs
-- Creadores digitales
-- Coleccionistas
-- Usuarios interesados en Web3 y blockchain
+
+### Traders de NFTs
+Usuarios con experiencia en activos digitales que compran y venden NFTs con fines de inversión o especulación.  
+Necesitan un sistema rápido, seguro y transparente para realizar pujas, transferencias y seguimiento de sus activos en tiempo real.
+
+### Creadores digitales
+Artistas, diseñadores o desarrolladores que generan contenido digital y desean tokenizar su trabajo como NFTs para comercializarlo.  
+Buscan herramientas sencillas para mintear activos, publicarlos en subastas y recibir pagos automáticos sin intermediarios.
+
+### Coleccionistas
+Usuarios interesados en adquirir NFTs por valor cultural, artístico o personal.  
+Priorizan facilidad de uso, visualización clara de los activos y seguridad en las transacciones.
+
+### Usuarios Web3
+Personas familiarizadas con blockchain y wallets cripto que desean una plataforma descentralizada donde mantengan la custodia total de sus fondos y puedan interactuar directamente con smart contracts.
 
 ## Usuarios secundarios
-- Desarrolladores blockchain
-- Startups que deseen utilizar el token del ecosistema
+
+### Desarrolladores blockchain
+Pueden integrarse al ecosistema para extender funcionalidades, auditar contratos o desarrollar nuevas herramientas sobre la plataforma.
+
+### Startups o comunidades Web3
+Organizaciones interesadas en utilizar el token o el marketplace como base para sus propios proyectos digitales o económicos.
+
+---
 
 ## Contexto tecnológico
-El sistema interactúa con:
 
-Hardware:
-- Computadores personales
-- Dispositivos móviles
+El sistema operará completamente en un entorno Web3, interactuando con los siguientes componentes:
 
-Software:
-- Navegadores web (Chrome, Brave, Firefox)
-- Wallets como MetaMask o WalletConnect
+### Hardware
+- Computadores personales y portátiles para uso web completo
+- Dispositivos móviles para acceso ligero y consulta de activos
 
-Infraestructura:
-- Smart Contracts desplegados en Ethereum Testnet
-- Servicio IPFS
+### Software
+- Navegadores web modernos (Chrome, Brave, Firefox)
+- Wallets como MetaMask o WalletConnect para autenticación y firma de transacciones
+- Frontend desarrollado como DApp usando tecnologías Web3
+
+### Infraestructura blockchain
+- Smart Contracts desplegados en Ethereum Testnet para ejecutar la lógica del negocio
+- Red Ethereum para almacenamiento inmutable y validación de transacciones
+- IPFS para almacenamiento descentralizado de metadatos y archivos de NFTs
 
 <img width="1174" height="285" alt="image" src="https://github.com/user-attachments/assets/55c91fd8-6b2c-4f34-8c02-dc96b87405c1" />
 
@@ -75,25 +109,62 @@ Infraestructura:
 
 # 4. Proceso de Interacción
 
+A continuación, se describe cómo cada tipo de usuario interactúa con la plataforma y cuáles son sus objetivos principales dentro del ecosistema.
+
+---
+
 ## Usuario estándar
-1. Conecta su wallet al sistema
-2. Visualiza saldo de tokens
-3. Envía y recibe tokens P2P
-4. Visualiza, envía y recibe NFTs dentro del ecosistema
-5. Participa en subastas
+
+El usuario estándar utiliza la plataforma como una billetera digital para gestionar sus activos criptográficos y participar ocasionalmente en el mercado de NFTs.  
+Su objetivo principal es administrar sus tokens y coleccionables de forma segura y descentralizada.
+
+Flujo de interacción:
+
+1. Accede a la aplicación web desde su navegador
+2. Conecta su wallet (MetaMask o WalletConnect)
+3. Consulta su saldo de tokens en tiempo real
+4. Envía y recibe tokens mediante transferencias P2P
+5. Visualiza, envía y recibe NFTs dentro del ecosistema
+6. Explora el marketplace y participa en subastas si lo desea
+7. Firma todas las transacciones localmente desde su wallet
+
+---
 
 ## Creador / Vendedor de NFTs
-1. Mintea un NFT
-2. Define precio inicial, duración y precio objetivo
-3. Publica la subasta
-4. Puede cancelarla antes de finalizar
-5. Recibe automáticamente el pago si se vende
+
+El creador es un usuario que genera contenido digital propio (arte, música, ilustraciones, coleccionables, etc.) y desea comercializarlo mediante tecnología blockchain.  
+Su objetivo es tokenizar sus activos como NFTs y venderlos en el marketplace sin intermediarios.
+
+Flujo de interacción:
+
+1. Conecta su wallet a la plataforma
+2. Crea (mintea) un NFT registrándolo en la blockchain
+3. Almacena los metadatos del activo en IPFS
+4. Define las condiciones de venta:
+   - precio inicial
+   - duración de la subasta
+   - precio objetivo de venta inmediata (opcional)
+5. Publica el NFT en el marketplace
+6. Puede cancelar la subasta antes de finalizar si lo desea
+7. Recibe automáticamente los fondos cuando el NFT es vendido
+
+---
 
 ## Comprador / Postor
-1. Explora el marketplace
-2. Realiza pujas sobre NFTs
-3. Espera el cierre automático de la subasta
-4. Si gana, el NFT se transfiere automáticamente a su wallet
+
+El comprador o postor es un usuario interesado en adquirir NFTs para colección, uso personal o inversión.  
+Busca explorar los activos disponibles y participar en subastas de manera transparente y segura.
+
+Flujo de interacción:
+
+1. Conecta su wallet
+2. Explora el catálogo de NFTs disponibles en el marketplace
+3. Consulta información del activo (precio actual, tiempo restante, historial de pujas)
+4. Realiza pujas sobre los NFTs de interés
+5. Espera el cierre automático de la subasta
+6. Si resulta ganador:
+   - el NFT se transfiere automáticamente a su wallet
+   - el pago se ejecuta de forma automática mediante smart contracts
 
 ---
 
