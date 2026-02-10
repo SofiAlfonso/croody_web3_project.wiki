@@ -173,11 +173,32 @@ Flujo de interacción:
 
 # 5. Glosario
 
-- **Blockchain:** Registro distribuido e inmutable de transacciones
-- **Smart Contract:** Programa que ejecuta reglas automáticamente en la blockchain
-- **Wallet:** Billetera digital para firmar y enviar transacciones
-- **DApp:** Aplicación descentralizada que opera sobre blockchain
-- **Token (ERC20):** Activo digital fungible
-- **NFT (ERC721):** Activo digital único no fungible
-- **MetaMask:** Wallet no custodial para interactuar con Ethereum
-- **Gas:** Costo computacional por ejecutar transacciones en la red
+- **Blockchain:** Registro distribuido, descentralizado e inmutable donde se almacenan transacciones de forma segura y verificable.
+
+- **Smart Contract:** Programa desplegado en la blockchain que ejecuta reglas de negocio automáticamente sin intermediarios.
+
+- **DApp (Decentralized Application):** Aplicación que opera sobre una red blockchain y cuya lógica principal se ejecuta mediante smart contracts.
+
+- **Wallet:** Billetera digital que permite a los usuarios almacenar claves criptográficas, firmar transacciones y gestionar activos digitales.
+
+- **Wallet no custodial:** Tipo de wallet donde el usuario mantiene el control exclusivo de sus llaves privadas, sin que un servidor externo las almacene.
+
+- **Token (ERC20):** Activo digital fungible que representa una unidad de valor intercambiable dentro de la red Ethereum.
+
+- **NFT (ERC721):** Token no fungible que representa un activo digital único con identidad y propiedad verificables.
+
+- **Marketplace:** Plataforma digital donde los usuarios pueden comprar, vender o intercambiar activos digitales.
+
+- **Subasta:** Mecanismo de venta en el que múltiples usuarios realizan pujas por un activo durante un tiempo determinado.
+
+- **Puja (Bid):** Oferta económica realizada por un usuario para intentar adquirir un NFT en una subasta.
+
+- **Transacción P2P:** Transferencia directa de activos entre dos usuarios sin intermediarios.
+
+- **MetaMask:** Wallet no custodial que permite a los usuarios interactuar con aplicaciones Web3 desde el navegador.
+
+- **IPFS (InterPlanetary File System):** Sistema de almacenamiento distribuido utilizado para guardar archivos y metadatos de forma descentralizada.
+
+- **Testnet:** Red de prueba de Ethereum utilizada para desarrollar y validar aplicaciones sin usar dinero real.
+
+- **Gas:** Costo computacional necesario para ejecutar operaciones y transacciones en la blockchain de Ethereum.
