@@ -139,8 +139,11 @@ Con el fin de identificar y definir los principales requisitos funcionales del s
 ### 1. Primera aproximación – Brainstorming inicial
 
 Fecha: Enero de 2026 (primera weekly del equipo)
+
 Modalidad: Reunión de equipo
+
 Participantes: Equipo de desarrollo (sin participación del Product Owner)
+
 Técnica utilizada: Brainstorming
 
 En esta primera etapa se realizó una sesión de lluvia de ideas basada en un documento de referencia compartido previamente por el Product Owner. El objetivo fue alinear la comprensión del proyecto entre los miembros del equipo y contrastar las diferentes interpretaciones sobre el alcance y funcionalidades del sistema.
@@ -159,8 +162,11 @@ Evidencias:
 ### 2. Refinamiento de requisitos – Entrevista y exploración de prototipos
 
 Fecha: 31/01/2026
+
 Modalidad: Reunión virtual
+
 Participantes: Equipo de desarrollo y Product Owner
+
 Técnicas utilizadas:
 * Entrevista
 * Exploración de prototipos (mockups no funcionales)
@@ -187,8 +193,11 @@ Evidencias:
 ### 3. Profundización en las necesidades del usuario – User Story Mapping y mapa de empatía
 
 Fecha: 04/02/2026
+
 Modalidad: Clase presencial
+
 Participantes: Equipo de desarrollo (sin participación del Product Owner)
+
 Técnicas utilizadas:
 * User Story Mapping
 * Mapa de empatía
@@ -218,7 +227,7 @@ Participantes: Equipo de desarrollo
 Finalmente, a partir del User Story Mapping y los insumos recolectados en las etapas anteriores, se realizó la redacción final de los requisitos funcionales. Estos fueron socializados con el equipo durante una reunión grupal, en la cual se revisaron y aprobaron de manera conjunta.
 
 Evidencias:
-* Registro fotográfico de la reunión de validación
+* User story Mapping
 <img width="1131" height="652" alt="image" src="https://github.com/user-attachments/assets/14285509-aec9-49b2-97fd-0fd0336423c6" />
 
 # Análisis de la competencia
