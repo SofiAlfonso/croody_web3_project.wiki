@@ -48,8 +48,7 @@ Esta solución proporciona seguridad, descentralización, trazabilidad y control
 
 | Nombre | Rol | Responsabilidades | Foto |
 |--------|-------|------------------|
-| Ana Sofia Alfonso Moncada | UX Designer | Interaction Design and user experience |
-<img width="200" height="600" alt="image" src="https://github.com/user-attachments/assets/570c203d-456a-4619-9ee4-ffb3dcb86068" /> |
+| Ana Sofia Alfonso Moncada | UX Designer | Interaction Design and user experience | <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/570c203d-456a-4619-9ee4-ffb3dcb86068" /> |
 
 | Juan Nicolás Vasquez Ocampo | SCRUM MASTER | Leadership and team management |
 | Mateo Garcia Carreño | Frontend | UI implementation and Web3 integration |
