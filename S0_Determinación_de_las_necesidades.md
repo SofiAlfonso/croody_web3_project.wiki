@@ -4,8 +4,10 @@
 ### 1.	Autenticación y sesión de usuario
 RF-01. Conexión de wallet
 > La aplicación debe permitir que el usuario se autentique mediante una billetera digital compatible, sin necesidad de crear usuario y contraseña tradicionales.
+
 RF-02. Desconexión de wallet
 > La aplicación debe permitir al usuario desconectar su wallet en cualquier momento.
+
 RF-03. Persistencia de sesión de wallet
 > El sistema debe mantener la sesión del usuario mientras su wallet se encuentre conectada.
  
