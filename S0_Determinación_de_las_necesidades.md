@@ -133,20 +133,21 @@ RF-40. Firma obligatoria de transacciones
 ## Proceso
 
 Para el proceso de definición de los requisitos funcionales se realizó una primera aproximación mediante un **Brainstorming** basado en un documento que el P.O nos compartió, esta lluvia de ideas se dio durante la primera weekly del equipo, en la cual  participamos todos los miembros exceptuando al P.O. Allí pudimos poner en contraste la definición que cada uno tenía del proyecto y logramos llegar a la redacción de Casos de uso básico sobre los cuáles se fueron construyendo los requisitos.
-<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/7e307968-bc7a-4aa1-8cac-040ccbe2a539" />
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4664f3a3-8c12-4b1c-a24d-c6e8506716d2" />
+
+<img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/7e307968-bc7a-4aa1-8cac-040ccbe2a539" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4664f3a3-8c12-4b1c-a24d-c6e8506716d2" />
 
 
 El segundo espacio en el que pudimos aterrizar los requisitos que la página necesita satisfacer se dio el 31/01/2026 de manera virtual junto al P.O, aquí compartimos los casos de uso con los que habíamos concluido, además de unos mocks o pantallas iniciales (no funcionales) que ayudaban a dar una idea de qué flujo tendrá el usuario dentro de la aplicación y de las funcionalidades que este va a poder realizar en el sistema. Las técnicas usadas durante este espacio pueden definirse como Entrevista y  exploración de prototipos.
 
-<img width="800" height="600" alt="Captura de pantalla 2026-02-10 a la(s) 1 43 59 p m" src="https://github.com/user-attachments/assets/ca9ba653-abaa-45ab-8ab0-073dd3600b38" />
-<img width="800" height="600" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 13 p m" src="https://github.com/user-attachments/assets/02fb7b74-c908-44c3-9ea1-2337e70cda5a" />
-<img width="800" height="600" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 32 p m" src="https://github.com/user-attachments/assets/f58e943e-244e-4704-b3f6-20b7d3b58d9d" />
+<img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 43 59 p m" src="https://github.com/user-attachments/assets/ca9ba653-abaa-45ab-8ab0-073dd3600b38" />
+<img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 13 p m" src="https://github.com/user-attachments/assets/02fb7b74-c908-44c3-9ea1-2337e70cda5a" />
+<img width="400" height="300" alt="Captura de pantalla 2026-02-10 a la(s) 1 44 32 p m" src="https://github.com/user-attachments/assets/f58e943e-244e-4704-b3f6-20b7d3b58d9d" />
 
 
 El tercer acercamiento se dio durante la clase presencial realizada el 04/02/2026, en este espacio pudimos iniciar la creación del User Story Mapping y crear herramientas como el mapa de empatía que nos ayudó a comprender el `dolor` de nuestros usuarios y público objetivo, aproximándonos a un entendimiento más profundo de sus necesidades y por ende de lo que la aplicación debía satisfacer. En este espacio participó todo el equipo exceptuando el P.O.
-<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/4a043b0d-9c21-416a-8de1-70edb6f4349e" />
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/58ea24b3-025b-45d1-8221-e79a4c783132" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/4a043b0d-9c21-416a-8de1-70edb6f4349e" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/58ea24b3-025b-45d1-8221-e79a4c783132" />
 
 Finalmente, los requisitos funcionales fueron definidos luego de la realización del user story mapping a cargo de Ana Sofia Alfonso M. y se compartieron durante una reunión grupal para aprobarlos el 10/02/2026. 
 ![PHOTO-2026-02-10-11-47-00](https://github.com/user-attachments/assets/e3f8752f-5fd7-4537-8ab9-e521efac83b1)
