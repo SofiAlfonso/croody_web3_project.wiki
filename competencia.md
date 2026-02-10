@@ -7,10 +7,12 @@ El objetivo es identificar similitudes, diferencias y oportunidades de mejora qu
 
 ## 🔍 Plataformas Analizadas
 
-- **OpenSea** → https://opensea.io/es  
-- **Magic Eden** → https://magiceden.io  
-- **Exchange.art** → https://exchange.art  
-- **Croody** → Proyecto académico propuesto
+| Plataforma | Empresa | URL | Comisión por transacción | Usuarios / Alcance |
+|-----------|---------|-----|-------------------------|-------------------|
+| **OpenSea** | Ozone Networks Inc. (USA) | https://opensea.io/es | 1% en ventas secundarias, 10% en drops primarios | 2.4M usuarios activos mensuales |
+| **Magic Eden** | Magic Eden Inc. (USA) | https://magiceden.io | 2% por transacción, listing gratis | Mayor volumen de transacciones NFT a nivel global |
+| **Exchange.art** | Exchange Art Inc. | https://exchange.art | Comisión variable sobre subastas | Nicho especializado en arte digital |
+| **Croody** | Proyecto académico (EAFIT) | - | Sin comisiones (proyecto educativo) | Contexto académico, 10-50 usuarios |
 
 ---
 
@@ -97,13 +99,22 @@ A diferencia de las plataformas comerciales analizadas, Croody prioriza:
 
 ---
 
+## 🔑 Factor diferenciador de Croody frente a la competencia
+
+Las plataformas analizadas son solo marketplaces: permiten comprar y vender NFTs pero no integran gestión de wallet ni token propio en un mismo ecosistema. Croody se diferencia en lo siguiente:
+
+| Aspecto | OpenSea / Magic Eden / Exchange.art | Croody |
+|---------|--------------------------------------|--------|
+| Wallet integrada con token propio | No, dependen de la crypto base de cada red | Sí, token ERC-20 propio como moneda interna |
+| Ecosistema completo | Solo marketplace | Wallet + token + NFTs + subastas en uno solo |
+| Código fuente | Cerrado | Open source, cualquiera puede auditar los contratos |
+| Comisiones | 1% - 2% por transacción | Sin comisiones (proyecto académico) |
+| Complejidad para usuarios nuevos | Alta (muchas funcionalidades, múltiples redes) | Baja (UX simplificada, una sola red, flujos directos) |
+
+---
+
 ## 📌 Conclusión
 
-El análisis comparativo evidencia que Croody adopta funcionalidades clave presentes en plataformas líderes como OpenSea, Magic Eden y Exchange.art, adaptándolas a un contexto académico y de menor complejidad técnica.
-
-Esto permite:
-- Justificar decisiones de diseño.
-- Validar la viabilidad del proyecto.
-- Demostrar alineación con estándares reales del ecosistema Web3.
+Croody toma las funcionalidades principales de plataformas como OpenSea, Magic Eden y Exchange.art (subastas, gestión de NFTs, wallets no custodiales) y las adapta a un contexto académico más simple. Lo que lo diferencia es que integra todo en un solo lugar (wallet, token, NFTs y subastas) en vez de ser solo un marketplace, y al ser open source cualquier persona puede verificar cómo funciona.
 
 ---

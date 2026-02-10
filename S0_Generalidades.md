@@ -1,7 +1,7 @@
 # 1. Descripción del Problema y Solución Software
 
 ## Problema
-Actualmente el intercambio de activos digitales (tokens y NFTs) se realiza principalmente a través de plataformas centralizadas que custodian los fondos de los usuarios.  
+Actualmente el intercambio de activos digitales (tokens y NFTs) se realiza principalmente a través de plataformas centralizadas que custodian los fondos de los usuarios.
 Este enfoque genera múltiples inconvenientes:
 
 - Pérdida de control sobre los activos
@@ -10,7 +10,23 @@ Este enfoque genera múltiples inconvenientes:
 - Falta de transparencia en las transacciones
 - Dependencia de terceros para validar operaciones
 
-Además, estas soluciones contradicen los principios de la Web3, donde los usuarios deberían mantener la propiedad y custodia total de sus activos digitales y poder interactuar directamente con la blockchain sin intermediarios.
+### Cifras que respaldan el problema
+
+**Hackeos y pérdidas en plataformas centralizadas:**
+
+- En 2024 se robaron **$2.2 billones USD** en hackeos a plataformas crypto, un 21% más que en 2023 ([Chainalysis, 2025](https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/))
+- Las pérdidas en plataformas centralizadas (CeFi) se duplicaron: pasaron de $339M en 2023 a **$694M en 2024** ([Invezz](https://invezz.com/news/2024/12/24/crypto-hack-losses-doubled-across-centralised-finance-platforms-in-2024-report/))
+- El **75% de los hackeos** en 2024 ocurrieron por robo de llaves privadas almacenadas en servidores centralizados ([CoinLaw](https://coinlaw.io/crypto-exchange-hacks-and-security-statistics/))
+- Casos puntuales: DMM Bitcoin perdió $305M (mayo 2024) y WazirX perdió $235M (julio 2024)
+- En total, la industria crypto acumula **$22.7 billones USD** en pérdidas históricas por hackeos y estafas ([Economy Insights](https://www.economyinsights.com/p/the-crypto-market-has-suffered-22-7-billion-in-losses-from-hacks-and-scams))
+
+**Tamaño del mercado NFT:**
+
+- El mercado global de NFTs se estimó entre $36B y $48B USD en 2024 ([CoinLaw](https://coinlaw.io/nft-market-growth-statistics/), [SkyQuest](https://www.skyquestt.com/report/non-fungible-token-NFT-market))
+- Ethereum procesa el **62%** de todas las transacciones NFT a nivel mundial
+- Se proyecta un crecimiento a más de **$700B USD para 2034** con un CAGR del 34% ([Precedence Research](https://www.precedenceresearch.com/non-fungible-token-market))
+
+Estas cifras muestran que el problema de seguridad en plataformas centralizadas es real y creciente, y que el mercado de NFTs tiene el tamaño suficiente para justificar una solución descentralizada como la que se propone.
 
 ## Solución Propuesta
 Se propone el desarrollo de una aplicación web descentralizada (DApp) sobre la red Ethereum que integre en un único ecosistema los principales servicios necesarios para la gestión de activos digitales.
