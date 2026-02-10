@@ -60,20 +60,20 @@ Esta solución proporciona seguridad, descentralización, trazabilidad y control
 
 ## Usuarios principales
 
-### Traders de NFTs
-Usuarios con experiencia en activos digitales que compran y venden NFTs con fines de inversión o especulación.  
-Necesitan un sistema rápido, seguro y transparente para realizar pujas, transferencias y seguimiento de sus activos en tiempo real.
+### Usuario estándar
+Persona que utiliza la aplicación principalmente como una billetera digital para administrar sus activos criptográficos.  
+Interactúa con el sistema para consultar su saldo, enviar y recibir tokens, y gestionar sus NFTs de forma segura.  
+No necesariamente participa activamente en el mercado, pero requiere una experiencia sencilla y confiable.
 
-### Creadores digitales
-Artistas, diseñadores o desarrolladores que generan contenido digital y desean tokenizar su trabajo como NFTs para comercializarlo.  
-Buscan herramientas sencillas para mintear activos, publicarlos en subastas y recibir pagos automáticos sin intermediarios.
+### Creador de NFTs
+Artistas, diseñadores, músicos o desarrolladores que generan contenido digital propio y desean comercializarlo como coleccionables digitales.  
+Utilizan la plataforma para mintear NFTs, publicarlos en subastas y recibir pagos automáticos sin intermediarios.  
+Buscan autonomía, trazabilidad de propiedad y monetización directa de su trabajo.
 
-### Coleccionistas
-Usuarios interesados en adquirir NFTs por valor cultural, artístico o personal.  
-Priorizan facilidad de uso, visualización clara de los activos y seguridad en las transacciones.
-
-### Usuarios Web3
-Personas familiarizadas con blockchain y wallets cripto que desean una plataforma descentralizada donde mantengan la custodia total de sus fondos y puedan interactuar directamente con smart contracts.
+### Comprador / Postor
+Usuarios interesados en adquirir NFTs por colección, inversión o uso personal.  
+Exploran el marketplace, analizan activos disponibles y realizan pujas en subastas.  
+Requieren transparencia en precios, seguridad en las transacciones y transferencia automática de propiedad.
 
 ## Usuarios secundarios
 
@@ -82,6 +82,9 @@ Pueden integrarse al ecosistema para extender funcionalidades, auditar contratos
 
 ### Startups o comunidades Web3
 Organizaciones interesadas en utilizar el token o el marketplace como base para sus propios proyectos digitales o económicos.
+
+<img width="1184" height="416" alt="image" src="https://github.com/user-attachments/assets/1edcf0ea-7075-45c8-89b4-ae8883f6ff3d" />
+
 
 ---
 
