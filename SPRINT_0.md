@@ -13,7 +13,7 @@
 
 > ### [Generalidades del proyecto](S0_Generalidades)
 
-> ### [Determinación de necesidades](#)
+> ### [Determinación de necesidades](S0_Determinación_de_las_necesidades)
 
 > ### [User Story Mapping y Backlog del Producto](#)
 
