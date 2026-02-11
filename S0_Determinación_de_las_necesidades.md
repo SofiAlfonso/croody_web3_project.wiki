@@ -22,7 +22,7 @@ RF-06. Detalle de NFT
 > El usuario debe poder acceder a una vista detallada de un NFT específico.
  
 RF-07. Enviar NFT
-El sistema debe permitir a un usuario enviar un NFT propio a la wallet de otro usuario.
+> El sistema debe permitir a un usuario enviar un NFT propio a la wallet de otro usuario.
  
 ### 3.	Marketplace y exploración de NFTs
 RF-08. Pantalla de inicio (Home)
@@ -217,6 +217,66 @@ Evidencias:
 <img width="1071" height="695" alt="image" src="https://github.com/user-attachments/assets/48d95d1a-2572-4012-ba9d-bd59f4700fcc" />
 
 # Análisis de la competencia
+
+Para el desarrollo del proyecto se analizaron tres aplicaciones Web3 que presentan funcionalidades similares a las que se planean implementar en Croody, principalmente en la gestión de NFTs, subastas y uso de wallets no custodiales.
+
+## 1. OpenSea
+
+### Empresa: 
+Ozone Networks Inc. (Estados Unidos)
+
+### Costo:
+* 1% de comisión en ventas secundarias
+* Hasta 10% en drops primarios
+
+### Descripción:
+OpenSea es el marketplace de NFTs más grande y generalista del mercado. Permite a los usuarios comprar, vender, transferir y subastar NFTs en múltiples blockchains como Ethereum, Polygon y Solana, integrándose con diversas wallets no custodiales.
+
+### Factor diferenciador frente a Croody:
+OpenSea se enfoca exclusivamente en el marketplace y no integra un token propio ni una wallet interna. Croody, en cambio, propone un ecosistema completo que integra wallet no custodial, token propio (ERC-20), NFTs y subastas dentro de una sola aplicación, con una UX simplificada y sin comisiones.
+
+## 2. Magic Eden
+
+### Empresa: 
+Magic Eden Inc. (Estados Unidos)
+
+### Costo:
+* Aproximadamente 2% de comisión por transacción
+* Publicación de NFTs sin costo inicial
+
+### Descripción:
+Magic Eden es un marketplace NFT con fuerte presencia en la red Solana y expansión a Ethereum. Destaca por su enfoque en comunidad, herramientas para creadores, subastas y sistemas de incentivos.
+
+### Factor diferenciador frente a Croody:
+A diferencia de Magic Eden, que utiliza su token principalmente como sistema de incentivos dentro de un marketplace de alta complejidad y múltiples redes, Croody integra un token propio como moneda central del ecosistema y prioriza una experiencia de usuario simplificada, orientada a reducir la fricción para usuarios no expertos en Web3.
+
+## 3. Exchange.art
+
+### Empresa: 
+Exchange Art Inc.
+
+### Costo:
+* Comisión variable aplicada a subastas
+
+### Descripción:
+Exchange.art es una plataforma especializada en NFTs de arte digital, donde las subastas son el principal mecanismo de venta. Ofrece curaduría de contenido y protección fuerte de regalías para artistas.
+
+### Factor diferenciador frente a Croody:
+Exchange.art se enfoca en un nicho específico (arte digital), mientras que Croody busca ser un ecosistema más general que permita no solo subastas, sino también gestión directa de tokens y envío de NFTs entre usuarios.
+
+## Diferenciación de la solución propuesta (Croody)
+
+A diferencia de las plataformas analizadas, Croody no es únicamente un marketplace, sino un ecosistema Web3 integrado que incluye:
+
+* Wallet no custodial integrada.
+
+* Token propio ERC-20 como moneda interna del sistema.
+
+* Gestión de NFTs (visualización, transferencia y subasta).
+
+* Subastas automatizadas mediante smart contracts.
+
+* Código open source y sin comisiones por transacción.
 
 
 
