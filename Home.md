@@ -26,6 +26,8 @@ Dentro de esa misma billetera, el usuario debe poder:
 > - El NFT cambia automáticamente de dueño
 > - El dinero va al vendedor
 
+## [Acuerdos](Acuerdos)
+
 ***
 
 ## [SPRINT 0](SPRINT_0)
