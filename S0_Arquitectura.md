@@ -85,53 +85,7 @@ Al cerrar la Auction:
 
 ## 5. Diagrama de Componentes
 
-```
-┌──────────────────────────────────────────────────────┐
-│                     USUARIO                          │
-│            Navegador + MetaMask (wallet externa)     │
-└────────────────────────┬─────────────────────────────┘
-                         │ firma local
-                         ▼
-┌──────────────────────────────────────────────────────┐
-│                  FRONTEND (DApp)                     │
-│           Next.js + React + Tailwind                 │
-│                                                      │
-│   ┌─────────┐   ┌──────────┐   ┌─────────────────┐  │
-│   │ Wallet  │   │   NFTs   │   │    Subastas     │  │
-│   │ (saldo, │   │ (ver,    │   │ (crear, pujar,  │  │
-│   │  enviar │   │  enviar, │   │  cerrar)        │  │
-│   │  tokens)│   │  recibir)│   │                 │  │
-│   └─────────┘   └──────────┘   └─────────────────┘  │
-│                                                      │
-│   ┌──────────────────────────────────────────────┐   │
-│   │        Wagmi + RainbowKit                    │   │
-│   │   (conecta wallet externa del usuario)       │   │
-│   └──────────────────────────────────────────────┘   │
-└────────────────────────┬─────────────────────────────┘
-                         │ JSON-RPC
-                         ▼
-┌──────────────────────────────────────────────────────┐
-│            ETHEREUM (Sepolia Testnet)                │
-│                                                      │
-│  ┌──────────────┐ ┌─────────────┐ ┌──────────────┐  │
-│  │ ProjectToken │ │NFTCollection│ │NFTMarketplace│  │
-│  │  (ERC-20)    │ │  (ERC-721)  │ │  (Subastas)  │  │
-│  │              │ │             │ │              │  │
-│  │ - balanceOf  │ │ - ownerOf   │ │- createAuct. │  │
-│  │ - transfer   │ │ - tokenURI  │ │- placeBid    │  │
-│  │ - approve    │ │ - transfer  │ │- endAuction  │  │
-│  └──────────────┘ └──────┬──────┘ └──────────────┘  │
-│                          │                           │
-│       Solidity 0.8.24 · OpenZeppelin · Hardhat       │
-└──────────────────────────┼───────────────────────────┘
-                           │ tokenURI
-                           ▼
-                  ┌──────────────────┐
-                  │      IPFS        │
-                  │ (metadata JSON   │
-                  │  + imágenes)     │
-                  └──────────────────┘
-```
+![Diagrama de Componentes](diagramaComponentes.png)
 
 ### Justificación del diseño
 
@@ -144,5 +98,3 @@ Se separaron 3 contratos independientes (token, NFTs, subastas) en vez de meter 
 Los metadatos de los NFTs van a IPFS porque guardar imágenes directamente en la blockchain sería muy costoso en gas.
 
 Se eligió Solidity como lenguaje de contratos porque es el estándar de Ethereum y tiene buena documentación, y Hardhat como entorno de desarrollo porque permite compilar, probar y desplegar todo desde un solo lugar.
-
-![Diagrama de Componentes](diagramaComponentes.png)
