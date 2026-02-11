@@ -4,13 +4,13 @@
 
 ## 1. Alcance del MVP
 
-El alcance del MVP cubre las 3 funcionalidades del reto:
+El MVP cubre las 3 funcionalidades del reto:
 
-| # | Funcionalidad | Incluido en el MVP | Fuera del alcance |
-|---|--------------|-------------|-----------------|
-| 1 | **Wallet** | Conectar wallet existente (MetaMask), ver saldo del token propio en tiempo real, enviar tokens P2P | Crear wallets propias, soporte multi-token, historial indexado |
-| 2 | **NFTs** | Ver mis NFTs, enviar NFTs a otro usuario, recibir NFTs | Curaduría, búsqueda avanzada, regalías |
-| 3 | **Subastas** | Publicar NFT en subasta, pujar, tiempo límite, transferencia automática del NFT al ganador y pago al vendedor | Venta directa a precio fijo, ofertas privadas, notificaciones |
+| # | Funcionalidad | Qué incluye |
+|---|--------------|-------------|
+| 1 | **Wallet** | Conectar wallet existente (MetaMask), ver saldo del token propio en tiempo real, enviar tokens P2P |
+| 2 | **NFTs** | Ver mis NFTs, enviar NFTs a otro usuario, recibir NFTs |
+| 3 | **Subastas** | Publicar NFT en subasta, pujar, tiempo límite, transferencia automática del NFT al ganador y pago al vendedor |
 
 Se despliega sobre Ethereum Sepolia Testnet (no se usan costos reales de gas).
 
