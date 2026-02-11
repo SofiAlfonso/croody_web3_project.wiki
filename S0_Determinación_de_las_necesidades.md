@@ -23,113 +23,99 @@ RF-06. Detalle de NFT
  
 RF-07. Enviar NFT
 El sistema debe permitir a un usuario enviar un NFT propio a la wallet de otro usuario.
-
  
-### 3.	Creación (mint) de NFTs
-RF-08. Carga de recursos del NFT
->El sistema debe permitir al usuario cargar los archivos necesarios para la creación de un NFT (imagen y datos descriptivos) mediante un formulario.
-
-RF-09. Almacenamiento en IPFS
-> La aplicación debe almacenar los recursos y la metadata del NFT en IPFS y obtener su identificador (hash).
-
-RF-10. Creación del NFT en blockchain
-> El sistema debe permitir al usuario crear (mintear) un NFT registrando su referencia (tokenURI) en un smart contract.
-
-RF-11. Confirmación visual de creación de NFT
-> La aplicación debe mostrar una confirmación visual cuando el NFT haya sido creado exitosamente.
- 
-### 4.	Marketplace y exploración de NFTs
-RF-12. Pantalla de inicio (Home)
+### 3.	Marketplace y exploración de NFTs
+RF-08. Pantalla de inicio (Home)
 > El sistema debe mostrar una pantalla de inicio donde se presenten NFTs destacados y subastas activas.
 
-RF-13. Exploración de NFTs
+RF-09. Exploración de NFTs
 > El sistema debe permitir a los usuarios visualizar NFTs disponibles en el marketplace.
 
-RF-14. Visualización de información del marketplace
+RF-10. Visualización de información del marketplace
 > Para cada NFT listado, la aplicación debe mostrar información relevante como precio, estado y propietario actual.
 
-RF-15. Filtrado y búsqueda
+RF-11. Filtrado y búsqueda
 > El sistema debe permitir filtrar y buscar NFTs según criterios definidos (ej. categoría, estado o creador).
 
  
-### 5.	Subastas de NFTs
-RF-16. Creación de subasta
+### 4.	Subastas de NFTs
+RF-12. Creación de subasta
 > El sistema debe permitir al propietario de un NFT crear una subasta definiendo condiciones como precio inicial y duración.
 
-RF-17. Visualización de subastas activas
+RF-13. Visualización de subastas activas
 > La aplicación debe permitir visualizar las subastas activas junto con su información actualizada.
 
-RF-18. Pantalla de detalle de subasta
+RF-14. Pantalla de detalle de subasta
 > La aplicación debe mostrar una vista detallada de la subasta con información actualizada.
 
-RF-19. Visualización de historial de pujas
+RF-15. Visualización de historial de pujas
 > El sistema debe mostrar el historial de pujas realizadas en una subasta.
 
-RF-20. Realización de pujas
+RF-16. Realización de pujas
 > El sistema debe permitir a los usuarios realizar pujas sobre una subasta activa mediante transacciones firmadas con su wallet, donde cada puja debe ser obligatoriamente más alta que la anterior.
 
-RF-21. Actualización del estado de subasta
+RF-17. Actualización del estado de subasta
 > El sistema debe reflejar en tiempo real o cuasi-real los cambios de estado de una subasta.
 
-RF-22. Cierre automático de subasta
+RF-18. Cierre automático de subasta
 > La subasta debe cerrarse automáticamente al cumplirse el tiempo establecido, según la lógica del smart contract, transfiriendo el dinero al vendedor y el NFT al último pujador.
 
-RF-23. Cancelación de la subasta
+RF-19. Cancelación de la subasta
 > El creador de la subasta debe poder cancelarla si esta aún no se encuentra cerrada, manteniendo el NFT en su propiedad.
  
-### 6.	Token del sistema (coin propia)
-RF-24. Visualización de saldo del token
+### 5.	Token del sistema (coin propia)
+RF-20. Visualización de saldo del token
 > El sistema debe permitir al usuario visualizar el saldo de la moneda propia del sistema asociada a su wallet.
 
-RF-25. Actualización del saldo
+RF-21. Actualización del saldo
 > La aplicación debe actualizar el saldo del usuario cuando se confirme una transacción que afecte su balance.
 
-RF-26. Envío de tokens a otro usuario
+RF-22. Envío de tokens a otro usuario
 > El sistema debe permitir al usuario enviar la moneda propia del sistema a otra dirección de wallet.
 
-RF-27. Validación de saldo suficiente
+RF-23. Validación de saldo suficiente
 > El sistema debe validar que el usuario cuente con saldo suficiente antes de permitir una transferencia.
 
-RF-28. Formulario de envío de tokens
+RF-24. Formulario de envío de tokens
 > El sistema debe mostrar un formulario donde el usuario pueda ingresar la dirección destino y el monto a transferir.
 
-RF-29. Visualización del historial de transacciones
+RF-25. Visualización del historial de transacciones
 > El sistema debe permitir al usuario visualizar un historial de transferencias entrantes y salientes del token del sistema.
 
-RF-30. Validación de formato de dirección
+RF-26. Validación de formato de dirección
 > El sistema debe validar que la dirección destino tenga un formato válido antes de ejecutar una transferencia.
 
-RF-31. Prevención de autoenvío
+RF-27. Prevención de autoenvío
 > El sistema debe advertir al usuario si intenta enviar tokens a su propia dirección.
  
-### 7️. Interacción, estados y feedback al usuario
-RF-32. Visualización de estados de carga
+### 6. Interacción, estados y feedback al usuario
+RF-28. Visualización de estados de carga
 > La aplicación debe mostrar indicadores de carga mientras se consultan datos desde la blockchain, IPFS o backend.
 
-RF-33. Mensajes de error y validación
+RF-29. Mensajes de error y validación
 > El sistema debe mostrar mensajes claros ante errores de conexión, transacciones fallidas o datos inválidos.
 
-RF-34. Confirmación de transacciones
+RF-30. Confirmación de transacciones
 > La aplicación debe mostrar el estado de las transacciones (pendiente, confirmada o fallida).
 
-RF-35. Mensajes de confirmación
+RF-31. Mensajes de confirmación
 > El sistema debe mostrar mensajes de confirmación antes de ejecutar acciones críticas como subastar un NFT o enviar tokens.
  
-### 8️. Backend e integración técnica
-RF-36. Indexación de NFTs y subastas
+### 7. Backend e integración técnica
+RF-32. Indexación de NFTs y subastas
 > El backend debe indexar NFTs y subastas a partir de eventos emitidos por la blockchain.
 
-RF-37. Exposición de endpoints de consulta
+RF-33. Exposición de endpoints de consulta
 > El backend debe exponer endpoints para consultar NFTs, subastas y metadata indexada.
 
-RF-38. Manejo de errores de blockchain
+RF-34. Manejo de errores de blockchain
 > El backend debe manejar errores de conexión o lectura desde la blockchain.
 
-RF-39. Sincronización con IPFS
+RF-35. Sincronización con IPFS
 > El backend debe facilitar la recuperación de metadata almacenada en IPFS.
  
-### 9️. Seguridad funcional
-RF-40. Firma obligatoria de transacciones
+### 8. Seguridad funcional
+RF-36. Firma obligatoria de transacciones
 > Toda acción que modifique el estado de la blockchain debe requerir la firma explícita del usuario.
 
 ## Proceso de Elicitación de Requisitos Funcionales
@@ -228,7 +214,7 @@ Finalmente, a partir del User Story Mapping y los insumos recolectados en las et
 
 Evidencias:
 * User story Mapping
-<img width="1253" height="713" alt="image" src="https://github.com/user-attachments/assets/fe736db4-1d00-4cac-8b9e-ee75f967f2b1" />
+<img width="1071" height="695" alt="image" src="https://github.com/user-attachments/assets/48d95d1a-2572-4012-ba9d-bd59f4700fcc" />
 
 # Análisis de la competencia
 
