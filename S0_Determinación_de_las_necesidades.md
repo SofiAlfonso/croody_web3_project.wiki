@@ -228,7 +228,7 @@ Finalmente, a partir del User Story Mapping y los insumos recolectados en las et
 
 Evidencias:
 * User story Mapping
-<img width="1131" height="652" alt="image" src="https://github.com/user-attachments/assets/14285509-aec9-49b2-97fd-0fd0336423c6" />
+<img width="1253" height="713" alt="image" src="https://github.com/user-attachments/assets/fe736db4-1d00-4cac-8b9e-ee75f967f2b1" />
 
 # Análisis de la competencia
 
