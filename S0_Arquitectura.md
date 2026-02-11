@@ -23,7 +23,8 @@ Se despliega sobre Ethereum Sepolia Testnet (no se usan costos reales de gas).
 | Usuarios concurrentes | 10 - 50 (contexto académico) |
 | Tiempo de carga del frontend | < 2 segundos |
 | Tiempo de confirmación en blockchain | ~15-30 seg (Sepolia) |
-| Metadatos NFT | Almacenados en IPFS |
+| Peticiones JSON-RPC por segundo | ~10-30 (lectura de saldos, NFTs, subastas) |
+| Tamaño máximo de metadata NFT en IPFS | < 10 MB por activo |
 
 ### Requisitos No Funcionales
 
@@ -52,8 +53,8 @@ Se despliega sobre Ethereum Sepolia Testnet (no se usan costos reales de gas).
 
 ```
 User (address)
-  ├── tiene saldo de ──▶ ProjectToken
-  ├── es dueño de ──▶ NFT (uno o varios)
+  ├── tiene saldo de ──▶ ProjectToken (uno)
+  ├── es dueño de ──▶ NFT (cero o varios)
   ├── crea ──▶ Auction (pone su NFT en subasta)
   └── hace ──▶ Bid (puja en una subasta)
 
