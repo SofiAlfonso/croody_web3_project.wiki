@@ -34,4 +34,15 @@
 
 # Prototipo
 
+
+
 # Prueba de prototipo
+
+| ID    | Caso de prueba            | Resultado esperado                                                  | Resultado |
+|------|---------------------------|----------------------------------------------------------------------|-----------|
+| CP-01 | Conectar wallet           | El usuario accede al sistema correctamente tras conectar su wallet  | Aprobado  |
+| CP-02 | Visualizar saldo de tokens| El usuario identifica claramente su saldo de tokens                 | Aprobado  |
+| CP-03 | Visualizar NFTs           | El usuario visualiza sus NFTs en formato de galería                 | Aprobado  |
+| CP-04 | Explorar marketplace      | El usuario navega el marketplace y comprende los NFTs disponibles   | Aprobado  |
+| CP-05 | Visualizar subasta        | El usuario accede al detalle de una subasta y entiende su estado    | Aprobado  |
+| CP-06 | Realizar puja             | El usuario comprende y ejecuta correctamente una puja válida       | Aprobado  |
