@@ -15,7 +15,7 @@
 
 > ### [Determinación de necesidades](S0_Determinación_de_las_necesidades)
 
-> ### [User Story Mapping y Backlog del Producto](#)
+> ### [User Story Mapping y Backlog del Producto](S0_User_Story_Mapping_y_Backlog_del_Producto)
 
 ## [Diseño de la Arquitectura](S0_Arquitectura)
 
