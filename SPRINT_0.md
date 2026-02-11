@@ -19,4 +19,4 @@
 
 ## [Diseño de la Arquitectura](S0_Arquitectura)
 
-## [Diseño de Interfaces](Diseño_de_Interfaces)
+## [Diseño de Interfaces](S0_Diseño_de_Interfaces)
