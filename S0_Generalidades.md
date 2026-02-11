@@ -108,9 +108,9 @@ Cualquier persona que se conecta a la plataforma y utiliza su billetera digital 
 Interactúa con el sistema para consultar su saldo, enviar y recibir tokens, y gestionar sus NFTs de forma segura.
 Es el rol base que todo usuario asume al conectar su wallet, independientemente de si participa o no en el marketplace.
 
-### Creador de NFTs
-Artistas, diseñadores, músicos, desarrolladores o cualquier usuario que decida generar contenido digital propio y tokenizarlo como coleccionable.
-Utilizan la plataforma para mintear NFTs, publicarlos en subastas y recibir pagos automáticos sin intermediarios.
+### Subastador de NFTs
+Son usuarios que cuentan con activos digitales como NFT´s minteados en otras plataformas y que buscan expandir su público de venta mediante un marketplace.
+Utilizan la plataforma para publicar NFT's en subastas y recibir pagos automáticos sin intermediarios.
 Buscan autonomía, trazabilidad de propiedad y monetización directa de su trabajo.
 
 ### Comprador / Postor
@@ -178,23 +178,21 @@ Flujo de interacción:
 
 ---
 
-## Creador / Vendedor de NFTs
+## Subastador de NFTs
 
-El creador es un usuario que genera contenido digital propio (arte, música, ilustraciones, coleccionables, etc.) y desea comercializarlo mediante tecnología blockchain.  
-Su objetivo es tokenizar sus activos como NFTs y venderlos en el marketplace sin intermediarios.
+El subastador es un usuario que cuenta con activos digitales como NFT´s minteados en otras plataformas y que buscan expandir su público de venta mediante un marketplace.  
+Su objetivo es vender sus activos como NFTs en el marketplace mediante subastas y sin intermediarios.
 
 Flujo de interacción:
 
 1. Conecta su wallet a la plataforma
-2. Crea (mintea) un NFT registrándolo en la blockchain
-3. Almacena los metadatos del activo en IPFS
-4. Define las condiciones de venta:
+2. Define las condiciones de venta:
    - precio inicial
    - duración de la subasta
    - precio objetivo de venta inmediata (opcional)
-5. Publica el NFT en el marketplace
-6. Puede cancelar la subasta antes de finalizar si lo desea
-7. Recibe automáticamente los fondos cuando el NFT es vendido
+3. Publica el NFT en el marketplace
+4. Puede cancelar la subasta antes de finalizar si lo desea
+5. Recibe automáticamente los fondos cuando el NFT es vendido
 
 ---
 
