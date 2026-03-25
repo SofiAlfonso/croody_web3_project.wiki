@@ -6,7 +6,7 @@
 
 ## Sprint Goal
 
-Implementar las funcionalidades core del frontend del marketplace: conexión de wallet, visualización de NFTs, sistema de subastas y transferencia de tokens, con datos mock que serán reemplazados por integración blockchain en sprints siguientes.
+Implementar las funcionalidades core del frontend del marketplace: conexión de wallet, visualización de NFTs y tokens, con datos mock que serán reemplazados por integración blockchain en sprints siguientes. Estas funcionalidades buscan obtener la configuración principal para los contratos en la blockchain, además de permitir al usuario una visualización inicial de sus activos.
 
 ---
 
@@ -19,10 +19,8 @@ Implementar las funcionalidades core del frontend del marketplace: conexión de 
 | — | Conexión de wallet (MetaMask) | ✅ Implementada | Soporte para MetaMask real + modo demo |
 | — | Dashboard con balance de tokens | ✅ Implementada | Muestra balance CRD y lista de NFTs |
 | — | Visualización de NFTs propios | ✅ Implementada | Galería de NFTs del usuario |
-| — | Detalle de NFT individual | ✅ Implementada | Página `/nft/[id]` con metadata |
-| — | Sistema de subastas (listado) | ✅ Implementada | Exploración de subastas activas |
-| — | Detalle de subasta con pujas | ✅ Implementada | Página `/auction/[id]` con sistema de pujas |
-| — | Envío de tokens P2P | ✅ Implementada | Página `/send` para transferir CRD |
+| — | Detalle de NFT individual | ✅ Implementada | Página `/nft/[id]` con metadata 
+| — | Visualización de tokens CRD | ✅ Implementada | Página `/dashboard` para ver CRD |
 | — | Modo demo sin wallet | ✅ Implementada | Dirección hardcoded `0xDEM0...` |
 
 > **Nota:** Todas las funcionalidades usan datos mock actualmente. La integración con blockchain (Wagmi, Viem, RainbowKit) y contratos inteligentes está planificada para sprints posteriores.
@@ -31,11 +29,10 @@ Implementar las funcionalidades core del frontend del marketplace: conexión de 
 
 | Ruta | Componente | Descripción |
 |---|---|---|
-| `/` | `HomeClient` | Landing page con hero, features y demo |
+| `/` | `HomeClient` | Landing page para conectar con la wallet|
 | `/dashboard` | `DashboardClient` | Panel principal del usuario: balance, NFTs, acciones |
 | `/nft/[id]` | `NFTDetailClient` | Detalle de un NFT específico |
-| `/auction/[id]` | `AuctionDetailClient` | Detalle de subasta con sistema de pujas |
-| `/send` | `SendClient` | Formulario de envío de tokens/NFTs |
+| `/nfts` | `readOwnedNftsFromChain` | Galeria de NFT's propios listados|
 
 ---
 
@@ -82,6 +79,3 @@ src/
 | Tailwind CSS 4 | Estilos y diseño |
 | Vercel | Despliegue (planeado) |
 
-### Commits Relevantes del Sprint
-
-> Completar con los commits principales del sprint, referenciando las HU implementadas.
