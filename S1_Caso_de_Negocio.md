@@ -8,23 +8,20 @@
 
 ### Descripción del Negocio
 
-Croody es una plataforma de bienestar gamificado que opera bajo el lema **"Emotional Software for the Bureaucratic Age"**. Su ecosistema digital (actualmente en v2.0) integra un compañero de IA llamado **Buddy**, una moneda virtual propia llamada **Luks**, y una tienda digital donde los usuarios pueden adquirir ítems y paquetes de Luks.
+Somos una empresa tecnológica enfocada en el desarrollo de soluciones Web3 orientadas a la gestión segura y eficiente de activos digitales. Nuestra propuesta consiste en la creación de una aplicación web que permite a los usuarios administrar wallets, visualizar y gestionar NFTs, y realizar operaciones dentro de un entorno blockchain de manera intuitiva y confiable. 
 
-Con más de **10,000 usuarios activos** y **2.5 millones de transacciones en Luks** procesadas, Croody busca expandir su ecosistema hacia el mundo Web3. El **Croody NFT Marketplace** es la nueva extensión de la plataforma: un marketplace tipo eBay donde los usuarios pueden crear, comprar, vender y subastar activos digitales (NFTs) utilizando un token propio (CRD/ProjectToken) como moneda de intercambio, operando sobre la blockchain de Ethereum (red de pruebas Sepolia).
-
-Esta expansión permite a Croody ofrecer a sus usuarios una forma de poseer, intercambiar y coleccionar activos digitales únicos dentro de su ecosistema gamificado.
+Nuestro objetivo es simplificar la interacción con el ecosistema blockchain, ofreciendo una experiencia accesible tanto para nuevos usuarios como para perfiles más avanzados, y posicionarnos como una solución sólida dentro del entorno Web3. 
 
 ### Misión
 
 Mejorar el bienestar de las personas a través de software emocional y gamificado, integrando tecnologías emergentes como blockchain y NFTs para ofrecer experiencias digitales únicas, transparentes y descentralizadas dentro del ecosistema Croody.
 
 ### Visión
-
-Ser la plataforma de referencia que conecta bienestar personal con economía digital, donde los usuarios no solo mejoran su calidad de vida sino que también participan activamente en un ecosistema de activos digitales accesible, seguro y con valor real dentro de la comunidad Croody.
+Consolidarnos en los próximos cinco años como una plataforma Web3 reconocida en el mercado latinoamericano por ofrecer una experiencia segura, accesible y confiable en la gestión de activos digitales, convirtiéndonos en una solución de referencia para la administración de wallets y NFTs. 
 
 ### Propuesta de valor
 
-- **Ecosistema integrado:** el NFT Marketplace se conecta con la economía existente de Luks y el ecosistema Croody, dando más utilidad a los activos de los usuarios.
+- **Ecosistema integrado:** el NFT Marketplace se conecta con l el ecosistema Croody, dando más utilidad a los activos de los usuarios.
 - **Simplicidad:** interfaz moderna y amigable que reduce la fricción de entrada al mundo Web3.
 - **Token propio (CRD):** economía interna que permite transacciones sin depender directamente de ETH para las operaciones del marketplace.
 - **Subastas tipo eBay:** un modelo de comercio conocido y probado, adaptado al mundo de los activos digitales.
@@ -36,7 +33,7 @@ Ser la plataforma de referencia que conecta bienestar personal con economía dig
 
 ### Investigación de mercado
 
-El mercado de NFTs experimentó un auge significativo entre 2021 y 2022, con plataformas como OpenSea superando los $30 mil millones en volumen de transacciones. Aunque el mercado se ha corregido desde entonces, la tecnología subyacente sigue siendo relevante y se está integrando cada vez más en sectores como gaming, arte digital, música, fitness y certificaciones.
+El mercado de NFTs experimentó un auge significativo entre 2021 y 2022, con plataformas como OpenSea superando los $30 mil millones en volumen de transacciones. Aunque el mercado se ha innovado desde entonces, la tecnología base sigue siendo relevante y se está integrando cada vez más en sectores como gaming, arte digital, música, fitness y certificaciones.
 
 **Fuentes y tendencias:**
 - Según DappRadar, el volumen de trading de NFTs en 2024 fue de aproximadamente $8.7 mil millones, mostrando una estabilización del mercado tras la corrección.
@@ -48,7 +45,7 @@ El mercado de NFTs experimentó un auge significativo entre 2021 y 2022, con pla
 
 | Segmento | Descripción | Necesidades |
 |---|---|---|
-| Usuarios actuales de Croody | Usuarios activos del ecosistema Croody/Buddy que ya manejan Luks | Nuevas formas de usar sus Luks, coleccionables digitales, recompensas únicas |
+| Usuarios actuales de Croody | Usuarios activos del ecosistema Croody que ya manejan la moneda | Nuevas formas de usar sus monedas, coleccionables digitales, recompensas únicas |
 | Creadores digitales | Artistas, diseñadores e ilustradores que buscan monetizar su trabajo | Herramientas de minting fáciles, baja barrera de entrada, visibilidad |
 | Coleccionistas | Personas interesadas en adquirir y acumular activos digitales únicos | Catálogo diverso, subastas competitivas, verificabilidad de autenticidad |
 | Entusiastas Web3 | Usuarios familiarizados con blockchain que buscan nuevas plataformas | Integración con wallets populares, transparencia, token nativo |
@@ -56,10 +53,10 @@ El mercado de NFTs experimentó un auge significativo entre 2021 y 2022, con pla
 
 ### Clientes objetivo
 
-**Perfil principal:** jóvenes entre 18 y 35 años, con interés en tecnología, bienestar, arte digital o finanzas descentralizadas. Familiarizados con el ecosistema Croody o dispuestos a unirse, y con experiencia o curiosidad por el uso de billeteras digitales (MetaMask).
+**Perfil principal:** jóvenes entre 18 y 35 años, con interés en tecnología, bienestar, arte digital o finanzas descentralizadas. Familiarizados con el ecosistema Croody o dispuestos a unirse, y con experiencia o curiosidad por el uso de billeteras digitales .
 
 **Insights clave:**
-- Los usuarios actuales de Croody ya están habituados a una economía virtual (Luks), lo que facilita la adopción de tokens blockchain.
+- Los usuarios actuales de Croody ya están habituados a una economía virtual, lo que facilita la adopción de tokens blockchain.
 - Prefieren plataformas con interfaz limpia y proceso de onboarding sencillo.
 - Valoran la transparencia en costos y comisiones.
 - Buscan comunidades activas donde puedan descubrir nuevos creadores.
@@ -110,7 +107,7 @@ Croody NFT Marketplace resuelve el problema de la complejidad en el acceso al me
 
 1. **Experiencia simplificada:** conexión con un clic vía MetaMask, sin necesidad de configuraciones complejas.
 2. **Economía interna con CRD:** los usuarios operan con un token propio, lo que permite un ecosistema controlado y predecible para las transacciones.
-3. **Continuidad con Croody:** los usuarios que ya conocen la economía de Luks encontrarán un modelo familiar adaptado a blockchain.
+3. **Continuidad con Croody:** los usuarios que ya conocen la economía, así que encontrarán un modelo familiar adaptado a blockchain.
 4. **Modelo de subastas familiar:** inspirado en eBay, un modelo que millones de personas ya conocen y entienden.
 5. **Seguridad por diseño:** contratos inteligentes auditables basados en estándares OpenZeppelin, con liquidación automática de subastas.
 6. **Entorno de pruebas:** al operar en Sepolia Testnet, permite a los usuarios experimentar sin riesgo financiero real.
