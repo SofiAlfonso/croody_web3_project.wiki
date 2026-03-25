@@ -11,12 +11,12 @@
 ---
 
 
-## [Caso de Negocio](caso-de-negocio)
+## [Caso de Negocio](S1_Caso_de_Negocio)
 
-## [Casos de Pruebas (CP)](casos-de-prueba)
+## [Casos de Pruebas (CP)](S1_Pruebas_Funcionales)
 
-## [Calidad del Software](calidad-de-software)
+## [Calidad del Software](S1_Calidad_del_Software)
 
-## [Desarrollo de código](desarrollo-de-codigo)
+## [Desarrollo de código](S1_Desarrollo_MVP)
 
 
