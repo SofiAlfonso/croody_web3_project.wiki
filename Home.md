@@ -32,6 +32,6 @@ Dentro de esa misma billetera, el usuario debe poder:
 
 ## [SPRINT 0](SPRINT_0)
 
-## [SPRINT 1](#)
+## [SPRINT 1](SPRINT_1)
 
 ## [SPRINT 2](#)
