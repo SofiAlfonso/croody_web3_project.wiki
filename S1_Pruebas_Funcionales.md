@@ -1,5 +1,7 @@
 # Pruebas Funcionales Manuales — Sprint 1
 
+> Nota aclaratoria: Los bugs reportados fueron hallazgos de hace 1 o 2 semanas cuando el desarrollo se encontraba casi a su totalidad, para la fecha del entregable estos pueden encontrarse ya corregidos. 
+
 ## Lineamientos
 
 ### Formato de Criterios de Aceptación
