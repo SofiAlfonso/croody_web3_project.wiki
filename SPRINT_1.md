@@ -16,7 +16,7 @@
 </ul>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>2. Colección de NFTs (ERC-721)</strong></p>
 <ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">Creación / Minting de NFTs propios con metadata e imagen almacenados en IPFS</li>
+<li class="whitespace-normal break-words pl-2">Visualización de NFTs propios con metadata e imagen almacenados en IPFS</li>
 <li class="whitespace-normal break-words pl-2">Exploración de la colección disponible en el marketplace</li>
 <li class="whitespace-normal break-words pl-2">Transferencia directa de NFTs a otras direcciones</li>
 </ul>
