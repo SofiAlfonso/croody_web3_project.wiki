@@ -1,1 +1,1 @@
-# Sprint 1 — MVP Versión 1
+# Sprint 1 — MVP Versión 2
