@@ -30,7 +30,7 @@ Actualmente, en este repositorio:
 
 ## Extras comprometidos para Sprint 2 (estado real del repo)
 
-- [ ] Corregir todos los errores detectados por análisis estático de código del Sprint 1.
+- [x] Corregir todos los errores detectados por análisis estático de código del Sprint 1.
 - [ ] Configurar CI/CD para ejecutar pruebas automáticas en cada Pull Request y bloquear merge si falla alguna.
   - Estado actual: no se encontró pipeline en `.github/workflows`.
 - [ ] Implementar reporte de coverage visible en el README del repositorio.
