@@ -1,33 +1,37 @@
-## Pruebas Automáticas de Software
+# Pruebas Automáticas de Software
 
-### Estrategia general
+## Estrategia general (Sprint 2)
 
-Todas las funcionalidades entregadas en el Sprint 2 deben estar cubiertas por al menos **dos pruebas automáticas**: una para el happy path y otra para un flujo alternativo o de error.
+Para el Sprint 2, la estrategia de pruebas se organiza por HU implementada, priorizando:
+- **Happy path** (flujo principal esperado).
+- **Flujo alternativo/error** (validaciones, permisos, estados inválidos).
 
-### Tabla de estrategia de pruebas
-
-Las pruebas de contratos se implementan con **Hardhat + Chai/Mocha**. Las pruebas de frontend e integración usan **Vitest** (compatible con Next.js 15+ y Wagmi). Las pruebas E2E usan **Playwright**.
-
-| Funcionalidad | Tipo de Prueba | Herramienta | Justificación |
-|---|---|---|---|
-| `ProjectToken` — despliegue y mint inicial (happy path) | Unitaria | Hardhat + Chai | Verificar que el contrato se despliega con el nombre, símbolo y supply correcto. No depende de otros contratos. |
-| `ProjectToken` — transferencia P2P entre wallets | Unitaria | Hardhat + Chai | Validar que `transfer()` descuenta el saldo del emisor y acredita al receptor correctamente, y que falla si el saldo es insuficiente. |
-| `ProjectToken` — approve y allowance | Unitaria | Hardhat + Chai | El patrón `approve → transferFrom` es crítico para el marketplace; se prueba que el allowance se registra y se consume correctamente. |
-| `NFTCollection` — mint de NFT con metadata | Unitaria | Hardhat + Chai | Verificar que el tokenId se incrementa, el owner es correcto y el tokenURI queda asignado. Flujo alternativo: mint sin URI válida. |
-| `NFTMarketplace` — listado de NFT a precio fijo | Unitaria + Escenarios | Hardhat + Chai | Unitaria: listing exitoso. Escenarios: precio = 0, NFT no aprobado al marketplace, NFT ya listado. |
-| `NFTMarketplace` — compra directa (`buyItem`) | Integración | Hardhat + Chai | Verificar el flujo completo: `approve` de tokens → `buyItem` → transferencia de tokens al vendedor y NFT al comprador. Flujo alternativo: tokens insuficientes. |
-| `NFTMarketplace` — creación de subasta | Unitaria + Escenarios | Hardhat + Chai | Unitaria: subasta creada con precio y duración válidos. Escenarios: duración = 0, NFT no aprobado, precio base negativo. |
-| `NFTMarketplace` — sistema de pujas (`placeBid`) | Integración | Hardhat + Chai | Verificar que la puja se registra, los tokens quedan retenidos y se hace refund al pujador anterior superado. Flujo alternativo: puja ≤ puja actual (debe revertir). |
-| `NFTMarketplace` — finalización de subasta (`endAuction`) | Integración | Hardhat + Chai | Verificar que al expirar el tiempo: NFT se transfiere al ganador y tokens se transfieren al vendedor. Flujo alternativo: llamada antes de que expire (debe revertir). |
-| Conexión y desconexión de wallet (RainbowKit) | E2E | Playwright | Simular el flujo completo: usuario abre la app → conecta MetaMask → se muestra el dashboard con su balance → desconecta → regresa al Home. |
-| Flujo E2E de puja en el marketplace | E2E | Playwright | Simular: conectar wallet → navegar a subasta activa → aprobar tokens → pujar → verificar que la puja aparece en el historial de `AuctionDetail.tsx`. |
+Actualmente, en este repositorio:
+- **Contratos:** `Hardhat + Chai/Mocha` (`contracts/test/*.test.ts`).
+- **Frontend y hooks:** `Vitest + Testing Library` (`src/test/**`).
+- **E2E con Playwright:** **no está configurado** en el proyecto actual (no hay dependencia ni specs E2E).
 
 ---
 
-### Extras comprometidos para Sprint 2
+## Tabla de estrategia de pruebas (ajustada a HU del Sprint 2)
 
-- [ ] Corregir todos los errores detectados por el análisis estático de código del Sprint 1.
-- [ ] Configurar CI/CD para ejecutar pruebas automáticas en cada Pull Request y bloquear el merge si alguna falla.
-- [ ] Implementar reporte de coverage y mantenerlo visible en el README del repositorio.
+| HU | Funcionalidad | Tipo de prueba | Herramienta | Cobertura actual |
+|---|---|---|---|---|
+| **HU-12** | Crear subasta | Unitaria + escenarios de contrato | Hardhat + Chai | **Cubierta**: creación exitosa, validación de owner, aprobación del NFT, precio > 0, duración > 0. |
+| **HU-13** | Cancelar subasta | Unitaria + escenarios de contrato | Hardhat + Chai | **Cubierta**: cancelar sin pujas, rechazo con pujas, rechazo por no-vendedor, rechazo si ya terminó. |
+| **HU-14** | Ver detalle de subasta | Contrato + UI de componente | Hardhat + Chai + Vitest | **Cubierta**: `getAuction` (estado inicial/actualizado/finalizado/cancelado) y render de `AuctionDetail`. |
+| **HU-15** | Realizar puja | Integración de contrato + UI de componente | Hardhat + Chai + Vitest | **Cubierta**: puja válida, sobrepuja con refund, rechazo por puja baja/no mayor, seller no puede pujar, expiración; UI de botón y flujo de puja. |
+| **HU-17** | Cierre automático de subastas | Integración de contrato | Hardhat + Chai | **Cubierta**: cierre tras expiración con y sin pujas, transferencias NFT/tokens, rechazo antes de tiempo y doble cierre. |
+| **HU-05** | Enviar tokens | Hook/UI logic + contrato ERC-20 | Vitest + Hardhat + Chai | **Cubierta**: validación de dirección/monto, estado pending/error, éxito/fallo tx (`useSendTokens`); transferencias y allowance en `ProjectToken`. |
+| **HU-09** | Envío de NFT | Contrato ERC-721 + UI parcial | Hardhat + Chai + Vitest | **Parcial**: transferencias ERC-721 y permisos cubiertos en contrato; hook `useTransferNft` aún está en modo placeholder (sin flujo on-chain real). |
+| **HU-18** | Estado de transacciones | Hook/UI state | Vitest | **Parcial**: estado `isPending/error` cubierto en `useSendTokens`; faltan pruebas equivalentes para `useCreateAuction`, `usePlaceBid`, `useEndAuction`, `useTransferNft`. |
 
 ---
+
+## Extras comprometidos para Sprint 2 (estado real del repo)
+
+- [ ] Corregir todos los errores detectados por análisis estático de código del Sprint 1.
+- [ ] Configurar CI/CD para ejecutar pruebas automáticas en cada Pull Request y bloquear merge si falla alguna.
+  - Estado actual: no se encontró pipeline en `.github/workflows`.
+- [ ] Implementar reporte de coverage visible en el README del repositorio.
+  - Estado actual: existen scripts de coverage (`vitest --coverage` y `hardhat coverage`), pero no evidencia de publicación automática/badge en README.
