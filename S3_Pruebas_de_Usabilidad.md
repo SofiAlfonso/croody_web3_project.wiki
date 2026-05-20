@@ -98,7 +98,7 @@ Usuarios con conocimientos básicos de navegación web y uso de aplicaciones dig
 |---|---|---|---|
 | P01 | Dudó inicialmente sobre instalación de una extensión para la conexión de la wallet. | Bajo | No requiere ajuste. Es más un tema de conocimiento previo o experiencia en blockchain. |
 | P02 | Tuvo dificultad para identificar el historial de pujas. | Medio | Agregar un acceso directo al historial dentro del detalle de subasta. |
-| P02 | Dudó antes de confirmar la puja. | Medio | Mejorar el texto explicativo previo a la firma de la transacción. |
+| P02 | Dudó antes de confirmar la transacción. | Medio | Mejorar el texto explicativo previo a la firma de la transacción. |
 | P02 | Tardó en encontrar el historial de transacciones. | Bajo | Incluir acceso al historial desde el dashboard principal. |
 
 ---
@@ -113,7 +113,7 @@ La principal dificultad se presentó en la ubicación del historial de pujas, do
 
 | Ajuste | Justificación | Estado |
 |---|---|---|
-| Agregar mensajes más claros antes de confirmar una puja | Reducir dudas antes de acciones críticas. | Aplicado |
+| Agregar mensajes más claros antes de confirmar una transacción | Reducir dudas antes de acciones críticas. | Aplicado |
 | Mejorar estados visuales de carga y confirmación | Dar mayor claridad durante interacciones con blockchain. | Aplicado |
 | Agregar acceso directo al historial de pujas desde el detalle de subasta | Un participante no logró encontrar esta funcionalidad sin ayuda. | Aplicado |
 | Incluir acceso al historial de transacciones desde el dashboard | Reducir tiempo de búsqueda de la funcionalidad. | Aplicado |
