@@ -77,10 +77,10 @@ Concluir y pulir la implementación del producto, incorporando las funcionalidad
 
 | HU | Funcionalidad | Estado | Notas |
 |---|---|---|---|
-| HU-06 | Ver historial de transacciones | ✅ Implementada | El usuario puede ver todas sus transferencias de tokens CRD |
-| HU-16 | Ver historial de pujas | ✅ Implementada | Visible en el detalle de cada subasta `/auction/[id]` |
-| HU-19 | Mensajes de error claros | ✅ Implementada | Feedback visual ante errores de red, wallet o contrato |
-| HU-20 | Confirmar acciones críticas | ✅ Implementada | Modal de confirmación antes de acciones irreversibles |
+| HU-06 | Ver historial de transacciones |  Implementada | El usuario puede ver todas sus transferencias de tokens CRD |
+| HU-16 | Ver historial de pujas |  Implementada | Visible en el detalle de cada subasta `/auction/[id]` |
+| HU-19 | Mensajes de error claros |  Implementada | Feedback visual ante errores de red, wallet o contrato |
+| HU-20 | Confirmar acciones críticas |  Implementada | Modal de confirmación antes de acciones irreversibles |
 
 ---
 
@@ -243,7 +243,7 @@ Las pruebas se realizaron siguiendo el protocolo definido en el Sprint 2 (`S2_pr
 - Extensión [[MetaMask](https://metamask.io/)](https://metamask.io/) instalada
 - Cuenta en MetaMask configurada en la red Sepolia Testnet (o red local para desarrollo)
 
-> 💡 Si no tienes MetaMask, puedes explorar la app en **modo demo** — carga automáticamente una dirección de prueba sin necesidad de wallet real.
+>  Si no tienes MetaMask, puedes explorar la app en **modo demo** — carga automáticamente una dirección de prueba sin necesidad de wallet real.
 
 ---
 
