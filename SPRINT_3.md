@@ -415,25 +415,6 @@ El script genera automáticamente `src/lib/deployed-addresses.json` con las dire
 
 ---
 
-## Evidencias de Ceremonias
-
-### Sprint Planning
-
-> _[TODO: Agregar fecha, participantes, objetivos definidos y link a grabación o acta]_
-
-### Daily Standups
-
-> _[TODO: Agregar frecuencia, formato y link a evidencias]_
-
-### Sprint Review (para el cliente)
-
-> _[TODO: Agregar fecha, participantes, demo realizada y feedback del cliente]_
-
-### Sprint Retrospective
-
-> _[TODO: Agregar fecha, qué salió bien, qué mejorar y acciones concretas]_
-
----
 
 ## Arquitectura del Sistema
 
