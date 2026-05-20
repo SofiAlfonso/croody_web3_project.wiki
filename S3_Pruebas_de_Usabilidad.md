@@ -136,4 +136,4 @@ La principal dificultad se presentó en la ubicación del historial de pujas, do
 | Tareas completadas exitosamente | 15 |
 | Tasa de éxito promedio | 93.75% |
 | Satisfacción promedio | 4.5 / 5 |
-| Principales errores observados | Dificultad para ubicar historial de pujas, dudas en confirmación de puja y visibilidad inicial de conexión de wallet. |
+| Principales errores observados | Dificultad para ubicar historial de pujas, dudas en confirmación de puja y duda inicial de conexión de wallet. |
