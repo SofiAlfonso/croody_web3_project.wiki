@@ -13,10 +13,10 @@
 
 HU | Funcionalidad | Estado | Notas
 -- | -- | -- | --
-HU-06 | Ver historial de transacciones | ✅ Implementada | El usuario puede ver todas sus transferencias de tokens CRD
-HU-16 | Ver historial de pujas | ✅ Implementada | Visible en el detalle de cada subasta /auction/[id]
-HU-19 | Mensajes de error claros | ✅ Implementada | Feedback visual ante errores de red, wallet o contrato
-HU-20 | Confirmar acciones críticas | ✅ Implementada | Modal de confirmación antes de acciones irreversibles
+HU-06 | Ver historial de transacciones |  Implementada | El usuario puede ver todas sus transferencias de tokens CRD
+HU-16 | Ver historial de pujas |  Implementada | Visible en el detalle de cada subasta /auction/[id]
+HU-19 | Mensajes de error claros |  Implementada | Feedback visual ante errores de red, wallet o contrato
+HU-20 | Confirmar acciones críticas |  Implementada | Modal de confirmación antes de acciones irreversibles
 
 
 <hr>
@@ -111,8 +111,8 @@ Concluir y pulir la implementación del producto, incorporando las funcionalidad
 
 ### Estado del Backlog
 
-- **Sprint 3:** 4 historias de usuario — todas implementadas ✅
-- **Sprints anteriores:** cerrados ✅
+- **Sprint 3:** 4 historias de usuario — todas implementadas 
+- **Sprints anteriores:** cerrados 
 - **Items en Done (acumulado):** 26+
 
 ---
@@ -490,7 +490,3 @@ transferFrom()         transferFrom()
 ProjectToken           NFTCollection
   (ERC-20)              (ERC-721)
 ```
-
----
-
-*Última actualización: Sprint 3 — Producto Final*
