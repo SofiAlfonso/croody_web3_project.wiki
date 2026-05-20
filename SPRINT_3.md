@@ -9,3 +9,4 @@
 ---
 
 1. [Sprint Goal y Cumplimiento Funcional](S3_Cumplimiento_Funcional)
+2. [Caso de Negocio — Versión Final](S3_Caso_de_Negocio_Final)
