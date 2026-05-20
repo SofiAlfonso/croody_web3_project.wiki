@@ -2,7 +2,7 @@
 
 ### URL de la Aplicación
 
-> 🔗 **[https://croodyweb.vercel.app/]**
+> 🔗 **[https://croodyweb.vercel.app/](https://croodyweb.vercel.app/)**
 
 ### Plataforma
 
