@@ -15,4 +15,4 @@
 ## [Pruebas de Usabilidad](S3_Pruebas_de_Usabilidad)
 ## [Manual de Usuario](S3_Manual_de_Usuario)
 ## [Despliegue de la Aplicación](S3_Despliegue_de_la_Aplicacion)
-## [Arquitectura del Sistema]()
+## [Arquitectura del Sistema](S3_Arquitectura_del_Sistema)
