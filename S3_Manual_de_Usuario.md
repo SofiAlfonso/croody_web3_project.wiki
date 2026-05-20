@@ -1,5 +1,7 @@
 ## Manual de Usuario
 
+[Video/Instructivo de uso](https://eafit-my.sharepoint.com/:v:/g/personal/asalfonsom_eafit_edu_co/IQBAbUAB0_rxQKel7JC1pe_6AYSfeidKUp3q4nRwagxM2iI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OJHgWJ)
+
 > **Requisitos previos:** Navegador Chrome o Firefox actualizado · Extensión [MetaMask](https://metamask.io/) instalada · Cuenta configurada en Sepolia Testnet (o red local para desarrollo).
 >
 > Si no tienes MetaMask, puedes explorar la app en **modo demo** — carga automáticamente una dirección de prueba sin necesidad de wallet real.
@@ -98,21 +100,7 @@ Una vez conectado verás:
 
 ---
 
-### 10. Mensajes de Error
-
-Si ocurre un problema, la app mostrará un mensaje de error claro indicando qué salió mal.
-
-| Situación | Mensaje mostrado |
-|---|---|
-| Fondos CRD insuficientes | "No tienes suficientes tokens CRD para esta acción" |
-| Wallet desconectada | "Conecta tu wallet para continuar" |
-| Transacción rechazada en MetaMask | "La transacción fue cancelada" |
-| Error de red | "Error de conexión. Verifica tu red e intenta de nuevo" |
-
-
----
-
-### 11. Confirmación de Acciones Críticas
+### 10. Confirmación de Acciones Críticas
 
 Antes de ejecutar cualquier acción irreversible (transferir NFT, enviar tokens, crear subasta, pujar), aparecerá un **modal de confirmación** con el resumen de la acción. Debes confirmar explícitamente antes de que se envíe la transacción a la blockchain.
 
