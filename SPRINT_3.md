@@ -11,7 +11,7 @@
 1. [Sprint Goal y Cumplimiento Funcional](S3_Cumplimiento_Funcional)
 2. [Caso de Negocio — Versión Final](S3_Caso_de_Negocio_Final)
 3. [Casos de Prueba Sprint 3](S3_Casos_de_Prueba)
-4. [Pruebas Automáticas de Software]()
+4. [Pruebas Automáticas de Software](S3_Pruebas_Automaticas_de_Software)
 5. [Pruebas de Usabilidad]()
 6. [Manual de Usuario]()
 7. [Despliegue de la Aplicación]()
