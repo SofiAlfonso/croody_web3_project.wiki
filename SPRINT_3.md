@@ -21,23 +21,7 @@ HU-20 | Confirmar acciones críticas |  Implementada | Modal de confirmación an
 
 <hr>
 <h2>Evidencias de Ceremonias</h2>
-<h3>Sprint Planning</h3>
-<blockquote>
-<p><em>[TODO: Agregar fecha, participantes, objetivos definidos y link a grabación o acta]</em></p>
-</blockquote>
-<h3>Daily Standups</h3>
-<blockquote>
-<p><em>[TODO: Agregar frecuencia, formato y link a evidencias]</em></p>
-</blockquote>
-<h3>Sprint Review (para el cliente)</h3>
-<blockquote>
-<p><em>[TODO: Agregar fecha, participantes, demo realizada y feedback del cliente]</em></p>
-</blockquote>
-<h3>Sprint Retrospective</h3>
-<blockquote>
-<p><em>[TODO: Agregar fecha, qué salió bien, qué mejorar y acciones concretas]</em></p>
-</blockquote>
-<hr>
+
 <h2>Arquitectura del Sistema</h2>
 <pre><code>┌──────────────────────────┐
 │      Usuario Web3        │
