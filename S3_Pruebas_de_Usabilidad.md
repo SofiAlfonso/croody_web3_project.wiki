@@ -161,3 +161,6 @@ En un contexto donde las acciones son irreversibles, la ausencia de retroaliment
 | Tasa de éxito promedio | 79 % |
 | Satisfacción promedio | 4.6 / 5 |
 | Principales errores observados | Dificultad para ubicar historial de pujas, dudas en confirmación de puja y duda inicial de conexión de wallet. |
+
+### Evidencia
+[Proceso P03](https://eafit-my.sharepoint.com/:v:/g/personal/asalfonsom_eafit_edu_co/IQBjgHBKslb8SpgGfTgvizBiAX3UakpeZXhCIe9gF4EdnCA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uOikd8)
