@@ -115,13 +115,13 @@ La principal dificultad se presentó en la ubicación del historial de pujas, do
 |---|---|---|
 | Agregar mensajes más claros antes de confirmar una puja | Reducir dudas antes de acciones críticas. | Aplicado |
 | Mejorar estados visuales de carga y confirmación | Dar mayor claridad durante interacciones con blockchain. | Aplicado |
+| Agregar acceso directo al historial de pujas desde el detalle de subasta | Un participante no logró encontrar esta funcionalidad sin ayuda. | Aplicado |
+| Incluir acceso al historial de transacciones desde el dashboard | Reducir tiempo de búsqueda de la funcionalidad. | Aplicado |
 
 #### Ajustes propuestos para un Sprint 4
 
 | Ajuste | Justificación | Prioridad |
 |---|---|---|
-| Agregar acceso directo al historial de pujas desde el detalle de subasta | Un participante no logró encontrar esta funcionalidad sin ayuda. | Alta |
-| Incluir acceso al historial de transacciones desde el dashboard | Reducir tiempo de búsqueda de la funcionalidad. | Media |
 | Reforzar visualmente qué elementos de la galería son clicables | Mejorar comprensión de navegación hacia el detalle de NFT. | Media |
 
 ---
