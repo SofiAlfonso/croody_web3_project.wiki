@@ -2,7 +2,7 @@
 
 ### URL de la Aplicación
 
-> 🔗 **[TODO: Agregar link de Vercel una vez completado el despliegue]**
+> 🔗 **[https://croodyweb.vercel.app/]**
 
 ### Plataforma
 
@@ -54,12 +54,3 @@ npx hardhat run scripts/deploy.ts --network sepolia
 
 El script genera automáticamente `src/lib/deployed-addresses.json` con las direcciones para el frontend.
 
-#### Direcciones de Contratos Desplegados
-
-| Contrato | Dirección en Sepolia |
-|---|---|
-| ProjectToken (CRD) | `[TODO: agregar dirección tras el deploy]` |
-| NFTCollection | `[TODO: agregar dirección tras el deploy]` |
-| NFTMarketplace | `[TODO: agregar dirección tras el deploy]` |
-
----
